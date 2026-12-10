@@ -84,9 +84,12 @@ NOTES_MERGE = {
 
 DROP_COLUMNS = {"Additional Notes"}
 
+# Mark revised (purple) workbook cells in the pages. Off: pages show content only; see CHANGELOG.md for changes.
+SHOW_REVISION_MARKERS = False
+
 # Applied to every generated file, in order.
 REDACTIONS = [
-    (" All Task 2 changes are in purple text.", " Revised elements are marked 🟣."),
+    (" All Task 2 changes are in purple text.", ""),
     ("Revisions: Task 1 bullet", "Revisions: attribute subject bullet"),
 ]
 
