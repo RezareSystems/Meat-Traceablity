@@ -1,0 +1,86 @@
+Element ID,Functional Tier,Attribute Name,Attribute Subject,UNTP Record (Board: DFR / DCR / DPP / DCC / DTE),Data Type / Format,Cardinality,Description & Business Rules
+CONSIGNMENT-01,1. Consignment Identity,consignmentIdentifier,Movement (consignment),DTE (movement) event identifier,String / opaque identifier,1..1,System identifier for the eNVD consignment resource.
+CONSIGNMENT-02,1. Consignment Identity,consignmentNumber,Movement (consignment),DTE (movement) human-readable reference,String,1..1,Human-readable eNVD consignment reference used to retrieve and share the declaration.
+CONSIGNMENT-03,1. Consignment Identity,consignmentType,Movement (consignment),DTE › bizStep / action,CodeList,0..1,Type of consignment supported by the eNVD service.
+CONSIGNMENT-04,1. Consignment Identity,species,Product (lot),"DPP › productCategory, listed on the DTE",CodeList,1..1,Species category for the consigned livestock.
+CONSIGNMENT-05,2. Livestock Lot,lotHeadCount,Product (lot / mob),DTE (movement) quantity of each lot,Integer,1..*,Total number of livestock in each lot or line within the consignment.
+CONSIGNMENT-06,2. Livestock Lot,lotDescription,Product (lot / mob),"DPP › characteristics (lot level), listed on the DTE",String,1..*,"One or more livestock descriptions; currently unstructured. Room to structure this with breed, sex, age subject to standardised definitions"
+CONSIGNMENT-07,2. Livestock Lot,lotSex,Product (lot / mob),"DPP › characteristics (lot level), listed on the DTE",CodeList,0..*,"A codelist value for sex where relevant (e.g. steer, heifer, bull, ewe, ram, wether - but use ICAR and/or meat language codes)"
+CONSIGNMENT-08,2. Livestock Lot,lotBirthYear,Product (lot / mob),"DPP › characteristics (lot level), listed on the DTE",CodeList,0..*,A codelist value representing age (meat language codes) and/or year born age indicator.
+CONSIGNMENT-09,2. Livestock Lot,lotBreed,Product (lot / mob),"DPP › characteristics (lot level), listed on the DTE",CodeList,0..*,A codelist value representing breed.
+CONSIGNMENT-10,2. Livestock Lot,lotBrand,Product (lot / mob),"DPP › characteristics (lot level), listed on the DTE",String,0..*,Brand or earmark indicator
+CONSIGNMENT-11,2. Livestock Lot,lotShearingMonth,Product (lot / mob),"DPP › characteristics (lot level), listed on the DTE",CodeList,0..*,Month of shearing required for sheep and goats
+CONSIGNMENT-12,3. Origin,originLocationIdentifier,Place (origin farm),DTE › sourceList / bizLocation → DFR (idScheme PIC),String (8-char PIC),1..1,PIC of the property or place from which the livestock movement commences.
+CONSIGNMENT-13,3. Origin,originName,Party (origin owner),"DCR › name, referenced from the DTE",String,0..1,"Owner, business or person responsible for the livestock at origin."
+CONSIGNMENT-14,3. Origin,originAddress,Place (origin farm),DFR › address,Address object,0..1,"Journey-origin address with line, town/suburb, state and postcode."
+CONSIGNMENT-15,4. Destination,consigneeName,Party (consignee),"DCR › name, referenced from the DTE",String,0..1,Person or business to whom the livestock are consigned.
+CONSIGNMENT-16,4. Destination,consigneeAddress,Party (consignee),DCR › partyAddress,Address object,0..1,Postal or business address of the consignee when supplied.
+CONSIGNMENT-17,4. Destination,destinationPIC,Place (destination farm or facility),DTE › destinationList → DFR (idScheme PIC),String (8-char PIC),0..1,PIC of the destination property where required or available.
+CONSIGNMENT-18,4. Destination,destinationName,Place (destination),DFR › description / name,String,0..1,Name of destination place or business when different from consignee.
+CONSIGNMENT-19,4. Destination,destinationAddress,Place (destination),DFR › address,Address object,0..1,"Physical destination address with line, town/suburb, state and postcode."
+CONSIGNMENT-20,5. Logistics,movementDateTime,Movement (consignment),"DTE › eventTime, eventTimeZoneOffset",DateTime (ISO 8601),1..1,Date and time on which the consignment movement is scheduled or commenced.
+CONSIGNMENT-21,5. Logistics,vehicleRegistrations,Movement (transport),DTE (movement) logistics extension,Array of String,0..*,"Vehicle registration number(s) used for the movement, including multiple trucks.
+Source: eNVD waybill / transporter record."
+CONSIGNMENT-22,5. Logistics,transporter,Party (transporter),"DCR, referenced from the DTE",Party object,0..1,"Transporter identity and available contact details for the current movement.
+Source: eNVD transporter / supply-chain participant."
+CONSIGNMENT-23,5. Logistics,personInCharge,Party (person in charge),DCR / party reference with role on the DTE,Party object,0..1,"Person in charge of the livestock while they are being moved.
+Source: eNVD waybill declaration."
+CONSIGNMENT-24,,,,,,,
+CONSIGNMENT-25,5. Logistics,consignmentDescription,Movement (consignment),DTE (movement) description,String,0..1,"Concise human-readable description of the livestock and purpose or context of the movement.
+Source: eNVD declaration / movement record."
+CONSIGNMENT-27,7. Lifecycle & Audit,createdAt,Movement (record metadata),VC envelope › validFrom (not credentialSubject),DateTime (ISO 8601),1..1,"Timestamp when the consignment record was created.
+Source: eNVD audit metadata."
+CONSIGNMENT-28,7. Lifecycle & Audit,updatedAt,Movement (record metadata),VC envelope metadata (not credentialSubject),DateTime (ISO 8601),1..1,"Timestamp of the latest update to the consignment record.
+Source: eNVD audit metadata."
+CONSIGNMENT-29,7. Lifecycle & Audit,submittedAt,Movement (record metadata),VC envelope › validFrom / issuer (not credentialSubject),DateTime (ISO 8601),0..1,"Timestamp when the consignment was submitted, where exposed by the service.
+Source: eNVD submission metadata."
+CONSIGNMENT-30,8. Food Safety,whpClearanceBufferDays,Movement (derived from Product),DTE declaration; animal values in DPP › Health Treatment ext (withholdingPeriod),Integer,0..1,"Number of days remaining until the applicable withholding period expires at the consignment date. A value of 0 means WHP clearance has been reached.
+Source: eNVD / on-farm treatment record / APVMA WHP evidence."
+CONSIGNMENT-31,8. Food Safety,esiClearanceBufferDays,Movement (derived from Product),DTE declaration; animal values in DPP › Health Treatment ext (withholdingPeriod),Integer,0..1,"Number of days remaining until the applicable Export Slaughter Interval expires at the consignment date. A value of 0 means ESI clearance has been reached.
+Source: eNVD / APVMA ESI data / treatment evidence."
+CONSIGNMENT-32,8. Food Safety,whpEsiClearanceStatus,Movement (derived from Product),DTE declaration,CodeList,0..1,"Combined WHP and ESI clearance status at the consignment date. Values: CLEARED, ACTIVE_WITHHOLDING, NOT_DECLARED.
+Source: eNVD / treatment register / APVMA evidence."
+CONSIGNMENT-33,8. Food Safety,treatedFeedPastureExposureStatus,Product (lot / mob),DTE declaration,CodeList,0..1,"Status of exposure to treated pasture, fodder, grain or introduced feed and satisfaction of applicable WHP/ESI controls. Values: MET, NOT_MET, UNKNOWN.
+Source: paddock spray records / CVD / NVD."
+CONSIGNMENT-34,8. Food Safety,physicalContaminantDeclarationStatus,Movement (aggregate of Product),DTE declaration; animal values in DPP › characteristics,CodeList,0..1,"Consignment declaration status confirming no known physical contaminants, or that affected animals were identified and disclosed. Values: MET, NOT_MET, UNKNOWN.
+Source: treatment records / NVD."
+CONSIGNMENT-35,8. Food Safety,hgpUseDeclarationStatus,Movement (consignment),DTE declaration,CodeList,0..1,"Consignment-level declaration of HGP use and compliance with identification and record requirements. Values: MET, NOT_MET, UNKNOWN.
+Covers the declaration and record requirements, not whether animals were treated; see hgpTreatedAnimalsPresent (CONSIGNMENT-53), aggregated from animal-level hgpTreatmentStatus (ANIMAL-10).
+Source: HGP records / NVD / state rules."
+CONSIGNMENT-53,8. Food Safety,hgpTreatedAnimalsPresent,Movement (aggregate of Product),DTE declaration; derived from DPP › Health Treatment ext,CodeList,0..1 (1..1 for cattle),"Consignment summary of HGP treatment, derived from the individual-animal hgpTreatmentStatus of every animal in the consignment. Values: NONE_TREATED, SOME_TREATED, ALL_TREATED, UNKNOWN. Must not be inferred from feedingRegime.
+Source: cattle NVD HGP question / animal-level HGP records."
+CONSIGNMENT-36,8. Food Safety,cleanFeedPeriodElapsedDays,Product (lot / mob),DTE declaration,Integer,0..1,"Days on clean feed since alternate feedstuff (cotton trash) exposure.
+Source: NVD question."
+CONSIGNMENT-37,9. Welfare,transitDurationAndOffWaterTime,Movement (consignment),DTE (movement),Duration object (hours),0..1,"Consignment welfare durations covering elapsed transport time and cumulative time off water from deprivation at origin until unloading and access to water at destination.
+Source: waybill / dispatch and receipt events / transporter log."
+CONSIGNMENT-38,9. Welfare,preConsignmentCurfewDuration,Movement (consignment),DTE (movement),Float (hours),0..1,"Hours off feed for cattle, or off feed and water for sheep and goats, before loading. The deprivation basis must be recorded by species.
+Source: eNVD / dispatch records."
+CONSIGNMENT-39,9. Welfare,calfLastFeedToDelivery,Movement (consignment),DTE (movement),Duration object (hours),0..1,"For bobby calves, records hours from last feed to delivery and transport hours so relevant welfare limits can be assessed.
+Source: Bobby Calf NVD / feed and transport records."
+CONSIGNMENT-40,9. Welfare,deadOnArrivalRate,Movement (receipt),"DTE › bizStep (receiving) / disposition, reported by the processor",Float (%),0..1,"Animals dead on arrival divided by the declared consignment headcount, multiplied by 100. Store the underlying DOA count and denominator with the rate where available.
+Source: processor receipt records / receipt feedback."
+CONSIGNMENT-41,9. Welfare,transportWelfareStatus,Movement (consignment),DTE (movement),CodeList,0..1,"Declared Fit to Load and transport-curfew status for the consignment. Values: MET, NOT_MET, UNKNOWN; retain supporting departure and arrival timestamps.
+Source: eNVD waybill / transporter note / receiver record."
+CONSIGNMENT-42,9. Welfare,preConsignmentCurfewStatus,Movement (consignment),DTE (movement),CodeList,0..1,"Status confirming the applicable species-specific pre-consignment curfew or documented customer requirement was met. Values: MET, NOT_MET, UNKNOWN.
+Source: dispatch records."
+CONSIGNMENT-43,9. Welfare,bobbyCalfFitnessStatus,Movement (consignment),DTE (movement),CodeList,0..1,"Status confirming bobby-calf age, feeding, delivery and transport-duration conditions were met. Values: MET, NOT_MET, UNKNOWN.
+Source: Bobby Calf NVD / feed and transport records."
+CONSIGNMENT-44,9. Welfare,painReliefAdministered,"Product (animal), aggregated to Movement",DPP › characteristics; declared on DTE,Boolean,1..1,"True if an approved analgesic or anaesthetic agent was administered during all surgical procedures.
+Source: eNVD welfare declaration / NWD Pain Relief (PR) status."
+CONSIGNMENT-45,9. Welfare,mulesingStatus,"Product (animal, sheep)",DPP › characteristics; also wool bale DPP via NWD,CodeList (AWSS/NWD),0..1,"Sheep specific mulesing code: NM (Non-Mulesed), PR (Pain Relief Mulesed), AA (Analgesic/Anaesthetic), M (Mulesed).
+Source: National Wool Declaration (NWD) / AWSS eBale record."
+CONSIGNMENT-46,9. Welfare,surgicalHusbandryStatus,Product (animal),DPP › characteristics (husbandry procedures),Array of ProcedureObjects,0..*,"Record of invasive procedures: procedure type (castration, dehorning, mulesing), method, date, and age.
+Source: producer animal husbandry register / NWD declaration."
+CONSIGNMENT-47,10. Feeding,daysOnGrainFeed,Product (lot / animal),DPP › characteristics; declared on DTE,Integer (days),0..1,"Continuous days the consigned livestock were fed a qualifying grain ration under an applicable feedlot or feeding program.
+Source: NFAS feedlot records / feeding declaration."
+CONSIGNMENT-48,10. Feeding,alternateFeedstuffCleanFeedStatus,Product (lot / mob),DTE declaration,CodeList,0..1,"Status confirming the required clean-feed period after alternate-feedstuff exposure was completed before dispatch. Values: MET, NOT_MET, UNKNOWN.
+Source: Alternate Feedstuff Declaration / auditor verification."
+CONSIGNMENT-49,10. Feeding,feedingRegime,Product (animal / lot diet),"DPP › performanceClaim, assured by DCC (assessedProduct); declared on DTE",CodeList,1..1,"Dietary classification: 'PASTURE_100', 'GRAIN_FED_NFAS', 'GRAIN_ASSISTED', 'DROUGHT_FED'.
+Describes diet only. PASTURE_100 does not imply HGP-free or antibiotic-free status; carry those separately (CONSIGNMENT-35, CONSIGNMENT-53 and animal-level ANIMAL-10, ANIMAL-24).
+Source: eNVD Question 1 / PCAS declaration."
+CONSIGNMENT-50,10. Feeding,daysOnFeed,Product (animal / lot),DPP › characteristics,Integer,0..1,"Cumulative days fed a grain-based ration under feedlot conditions (0 for grassfed).
+Source: NFAS Feedlot Commodity Statement."
+CONSIGNMENT-51,12. Consignment Status,status,Movement (record metadata),VC envelope › credentialStatus,CodeList,0..1,"Lifecycle state of the consignment, such as draft/submitted where supplied by eNVD.
+Source: eNVD v3 API. Do not infer status solely from print timestamps."
+CONSIGNMENT-52,12. Consignment Status,authorisation,Party (declarant),VC envelope › proof (signature) on the DTE,Signature (digital),1..1,"Timestamped digital authorisation
+Corresponds to the NVD signature."
