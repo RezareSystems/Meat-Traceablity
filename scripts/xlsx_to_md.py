@@ -250,19 +250,36 @@ def crosswalk_page(ws, source_name):
 
 # ----------------------------------------------------------------- key
 def key_page(ws, source_name):
+    """Key tab: optional title line above each table, tables separated by blank rows, single-cell rows as notes."""
+    def vals(r):
+        return [cell_text(ws.cell(r, i).value) for i in range(1, 5)]
+
+    def single(v):
+        return bool(v[0]) and not any(v[1:])
+
     lines = [f"# {cell_text(ws['A1'].value)}", "", banner(source_name), cell_text(ws["A2"].value), ""]
-    r = 3
+    r, title = 3, None
     while r <= ws.max_row:
-        hdr = [cell_text(ws.cell(r, i).value) for i in range(1, 5)]
-        if any(hdr):
-            keep = [i for i, h in enumerate(hdr) if h]
-            body = []
+        v = vals(r)
+        if not any(v):
             r += 1
-            while r <= ws.max_row and any(cell_text(ws.cell(r, i).value) for i in range(1, 5)):
-                body.append([md(ws.cell(r, i + 1).value) for i in keep])
-                r += 1
-            lines += [f"## {hdr[0]}", "", table([hdr[i] for i in keep], body), ""]
+            continue
+        if single(v):
+            nxt = vals(r + 1) if r + 1 <= ws.max_row else ["", "", "", ""]
+            if sum(1 for x in nxt if x) >= 2:
+                title = v[0]                      # title line above a table
+            else:
+                lines += [f"*{md(v[0])}*", ""]    # explanatory note
+            r += 1
+            continue
+        keep = [i for i, h in enumerate(v) if h]
+        body = []
         r += 1
+        while r <= ws.max_row and any(vals(r)) and not single(vals(r)):
+            body.append([md(ws.cell(r, i + 1).value) for i in keep])
+            r += 1
+        lines += [f"## {title or v[0]}", "", table([v[i] for i in keep], body), ""]
+        title = None
     write(ROOT / "docs" / "07-subject-and-untp-key.md", "\n".join(lines))
 
 
