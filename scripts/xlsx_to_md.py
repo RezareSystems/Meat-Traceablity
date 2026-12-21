@@ -77,8 +77,7 @@ def is_purple(c):
 def write(path, text):
     for a, b in REDACTIONS:
         text = text.replace(a, b)
-    low = text.lower()
-    bad = [w for w in BANNED if w.lower() in low]
+    bad = [w for w in BANNED if re.search(r"\b" + re.escape(w) + r"\b", text, flags=re.I)]
     if re.search(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", text):
         bad.append("email address")
     if bad:
@@ -328,6 +327,122 @@ def changelog(ws, source_name):
     write_csv("changelog", [h for h in headers if h != "Previous Value"], list(reversed(rows)))
 
 
+
+# ----------------------------------------------------------------- assessments
+def _rows(wb, title, key):
+    headers, rows = read_sheet(wb[title])
+    return [{k: cell_text(v.value) for k, v in r.items()} for r in rows if cell_text(r[key].value)], headers, rows
+
+
+def _link_sources(text):
+    """Turn AU-CONF-* / AU-MET-* IDs into links to their vocabulary entries."""
+    def rep(m):
+        eid = m.group(0)
+        page = "02-conformance-vocabulary.md" if eid.startswith("AU-CONF") else "03-metric-vocabulary.md"
+        return f"[{eid}](../{page}#{anchor(eid)})"
+    return re.sub(r"AU-(?:CONF|MET)-[A-Z]+-\d+", rep, md(text))
+
+
+def _topic_links(codes, topics):
+    out = []
+    for c in [x.strip() for x in codes.split(";") if x.strip()]:
+        name, page = topics.get(c, (c, ""))
+        out.append(f"[{c} {name}]({page})" if page.startswith("http") else f"{c} {md(name)}")
+    return "<br>".join(out) or "—"
+
+
+def assessments_pages(wb, source_name):
+    out = ROOT / "docs" / "assessments"
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob("*.md"):
+        old.unlink()
+    ass, ah, araw = _rows(wb, "Assessments", "Assessment ID")
+    cri, ch, craw = _rows(wb, "Assessment Criteria", "Criterion ID")
+    per, ph, praw = _rows(wb, "Assessed Performance", "Performance Metric ID")
+    top, th, traw = _rows(wb, "Conformity Topics", "Topic Code")
+    topics = {t["Topic Code"]: (t["Topic (UNTP Conformity Topics 0.7.0)"], t["Topic Page"]) for t in top}
+    bnr = banner(source_name).replace("../CHANGELOG.md", "../../CHANGELOG.md")
+
+    # index
+    lines = ["# Conformance Assessments", "", bnr,
+             "Each **assessment** follows the UNTP conformity assessment model. It names the **object of assessment** "
+             "(the assessed facility, product or organisation) and has:", "",
+             "- one or more **criteria**: what is assessed, each linked to the UNTP conformity topics it covers;",
+             "- one or more **performance metrics**: the results reported, either a **determination** (e.g. Met / Not met) "
+             "or a **measure** (a value with a unit).", "",
+             "Assessments group the rows of the [Conformance Vocabulary](../02-conformance-vocabulary.md); some rows were combined where they "
+             "share a subject and topic, and relevant metrics from the [Metric Vocabulary](../03-metric-vocabulary.md) are included. "
+             "Items marked **Proposed** or **Provisional** are for the technical working group to confirm.", "",
+             "## Assessments", ""]
+    trs = []
+    for a in ass:
+        aid = a["Assessment ID"]
+        nc = sum(1 for c in cri if c["Assessment ID"] == aid)
+        npf = sum(1 for p in per if p["Assessment ID"] == aid)
+        trs.append([f"[{aid}]({anchor(aid)}.md)", md(a["Assessment Name"]), md(a["Object of Assessment"]),
+                    str(nc), str(npf), _topic_links(a["Conformity Topics"], topics), md(a["Status"])])
+    lines += [table(["ID", "Assessment", "Object of assessment", "Criteria", "Performance metrics", "Conformity topics", "Status"], trs), ""]
+    lines += ["## Where each conformance row went", ""]
+    rows = []
+    for a in ass:
+        for src in [x.strip() for x in a["Source Rows (Conformance / Metric)"].split(";") if x.strip()]:
+            rows.append([_link_sources(src), f"[{a['Assessment ID']}]({anchor(a['Assessment ID'])}.md) {md(a['Assessment Name'])}"])
+    lines += [table(["Source row", "Assessment"], rows), ""]
+    summ = wb["Summary & TWG Briefing"]
+    for r in range(1, summ.max_row + 1):
+        if cell_text(summ.cell(r, 2).value).startswith("• Assessments added"):
+            m = re.search(r"Metrics not yet linked to an assessment: (.*?)\.$", cell_text(summ.cell(r, 3).value))
+            if m:
+                lines += ["## Metrics not yet linked to an assessment", "", _link_sources(m.group(1)).replace("; ", "  \n"), ""]
+    lines += ["## Notes", "",
+              "- Conformity topic links go to the UNTP Conformity Topics vocabulary (version 0.2.0-working). Topics without a link are "
+              "proposed Australian extension topics, because UNECE has no matching topic.",
+              "- UNTP versions differ on where topics sit: the core taxonomy guidance puts them on each criterion, while the v0.7.0 "
+              "conformity credential schema also requires them on the assessment. These pages list them on each criterion and "
+              "summarise them for the assessment.", ""]
+    write(out / "README.md", "\n".join(lines))
+
+    # one page per assessment
+    for a in ass:
+        aid = a["Assessment ID"]
+        L = [f"# {aid} · {a['Assessment Name']}", "", bnr, md(a["Description"]).replace("<br>", " "), "",
+             table(["Field", "Value"], [
+                 ["**Object of assessment**", md(a["Object of Assessment"])],
+                 ["**Source rows**", _link_sources(a["Source Rows (Conformance / Metric)"])],
+                 ["**Conformity topics**", _topic_links(a["Conformity Topics"], topics)],
+                 ["**Reference standard / regulation**", md(a["Reference Standard / Regulation"]) or "—"],
+                 ["**Verification source & authority**", md(a["Verification Source & Authority"]) or "—"],
+                 ["**Status**", md(a["Status"])]]), "",
+             "## Criteria", ""]
+        for c in [c for c in cri if c["Assessment ID"] == aid]:
+            L += [f'<a id="{anchor(c["Criterion ID"])}"></a>', f"### {c['Criterion ID']} · {c['Criterion Name']}", "",
+                  table(["Field", "Value"], [
+                      ["**Description**", md(c["Description"])],
+                      ["**Conformity topics**", _topic_links(c["Conformity Topics"], topics)],
+                      ["**Reference**", md(c["Reference"]) or "—"],
+                      ["**Threshold values**", md(c["Threshold Values"]) or "—"],
+                      ["**Status**", md(c["Status"])]]), ""]
+        L += ["## Performance metrics", ""]
+        for p in [p for p in per if p["Assessment ID"] == aid]:
+            vals = p["Allowed Values / Unit"]
+            L += [f'<a id="{anchor(p["Performance Metric ID"])}"></a>', f"### {p['Performance Metric ID']} · {p['Metric Name']}", "",
+                  table(["Field", "Value"], [
+                      ["**Result type**", md(p["Result Type"])],
+                      ["**Allowed values**" if p["Result Type"] == "Determination" else "**Unit**", f"`{md(vals)}`" if vals else "—"],
+                      ["**Description**", md(p["Description"])],
+                      ["**Source**", _link_sources(p["Source"]) or "—"],
+                      ["**UNTP performance metric**", md(p["UNTP Performance Metric"]) or "—"],
+                      ["**Status**", md(p["Status"])]]), ""]
+        L += ["[← All assessments](README.md)", ""]
+        write(out / f"{anchor(aid)}.md", "\n".join(L))
+
+    write_csv("assessments", ah, araw)
+    write_csv("assessment-criteria", ch, craw)
+    write_csv("assessed-performance", ph, praw)
+    write_csv("conformity-topics", th, traw)
+    return len(ass)
+
+
 # ----------------------------------------------------------------- README
 def readme(source_name, counts):
     pages = [
@@ -335,6 +450,7 @@ def readme(source_name, counts):
         ("docs/01-prioritised-indicators.md", "Prioritised Indicators", f"{counts['01']} indicators ranked Tier 1–3"),
         ("docs/02-conformance-vocabulary.md", "Conformance Vocabulary & Gaps", f"{counts['02']} Met / Not Met credentials with UNECE gaps"),
         ("docs/03-metric-vocabulary.md", "Metric Vocabulary & Gaps", f"{counts['03']} quantitative metrics"),
+        ("docs/assessments/README.md", "Conformance Assessments", f"{counts['assess']} assessments, each with its criteria (linked to UNTP topics) and performance metrics"),
         ("docs/04-consignment-characteristics.md", "Consignment Characteristics", f"{counts['04']} consignment (movement) elements"),
         ("docs/05-live-animal-characteristics.md", "Live Animal Characteristics", f"{counts['05']} animal elements"),
         ("docs/06-external-standards-crosswalk.md", "External Standards Crosswalk", "GlobalG.A.P., SAI FSA, ISCC, CBAM / CSRD"),
@@ -420,6 +536,8 @@ def main(src):
     crosswalk_page(wb["External Standards Crosswalk"], src.name)
     key_page(wb["Subject & UNTP Key"], src.name)
     by_record_page(index, src.name)
+    if "Assessments" in wb.sheetnames:
+        counts["assess"] = assessments_pages(wb, src.name)
     changelog(wb["Change Log"], src.name)
     readme(src.name, counts)
     print("Generated pages:", counts, "| indexed elements:", len(index))

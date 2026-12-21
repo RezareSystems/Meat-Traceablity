@@ -94,7 +94,7 @@ REDACTIONS = [
 ]
 
 # Build fails if any of these appear in a generated file (case-insensitive).
-BANNED = ["We believe", "Check breadth", "Discuss whether", "Assess whether", "Assess if", "Task 1", "Task 2", "Task 3", "Task 4", "purple"]
+BANNED = ["We believe", "Check breadth", "Discuss whether", "Assess whether", "Assess if", "Task 1", "Task 2", "Task 3", "Task 4", "Task 5", "purple"]
 
 # Personal names to block are kept OUT of the repository: list them one per line in
 # scripts/banned_terms.local.txt (git-ignored). Email addresses are always blocked.
@@ -107,4 +107,5 @@ TASK_TITLES = {
     "Task 2": "Pasture-fed vs HGP / antibiotics (2026-12-09)",
     "Task 3": "Whiteboard model alignment (2026-12-10)",
     "Task 4": "Attribute subject restored (2026-12-15)",
+    "Task 5": "Assessments added (2026-12-22)",
 }
