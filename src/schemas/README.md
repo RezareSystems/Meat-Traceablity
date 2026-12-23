@@ -1,0 +1,1 @@
+The schemas folder contains JSON schemas for use with the red meat traceability project.

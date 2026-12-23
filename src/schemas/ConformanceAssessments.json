@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RezareSystems/Meat-Traceablity/schemas/ConformanceAssessments.json",
+  "title": "Conformity Assessments",
+  "description": "A list of conformity assessment definitions.",
+  "type": "array",
+  "items": { "$ref": "#/$defs/ConformanceAssessmentDefinition" },
+  "$defs": {
+    "ConformanceAssessmentDefinition": {
+      "title": "Conformance Assessment Definition",
+      "description": "Defines a single conformity assessment.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The unique identifier of the assessment."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The short name of the assessment."
+        },
+        "description": {
+          "type": "string",
+          "description": "A description of the assessment."
+        },
+        "object-type": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The type of object that is the subject of the assessment."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Draft", "Provisional", "Approved"],
+          "default": "Draft",
+          "description": "The lifecycle status of the assessment."
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri",
+          "description": "The target URI for the full definition of the assessment."
+        },
+        "topics": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ConformanceTopic" },
+          "description": "The conformance topics covered by the assessment."
+        }
+      },
+      "required": ["id", "name", "description", "object-type", "uri"],
+      "additionalProperties": false
+    },
+    "ConformanceTopic": {
+      "title": "Conformance Topic",
+      "description": "A topic addressed by a conformity assessment.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The unique identifier of the topic."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The topic display name."
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri",
+          "description": "Link to the topic definition."
+        }
+      },
+      "required": ["id", "name", "uri"],
+      "additionalProperties": false
+    }
+  }
+}
