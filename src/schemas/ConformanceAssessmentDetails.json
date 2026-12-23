@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RezareSystems/Meat-Traceablity/schemas/ConformanceAssessmentDetails.json",
+  "title": "Conformance Assessment Details",
+  "description": "The detailed definition of a single conformity assessment: its criteria and performance metrics.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The unique identifier of the assessment."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The short name of the assessment."
+    },
+    "description": {
+      "type": "string",
+      "description": "A description of the assessment."
+    },
+    "criteria": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CriterionDeclaration" },
+      "description": "The criteria against which conformity is assessed."
+    },
+    "metrics": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/PerformanceMetricDeclaration" },
+      "description": "The performance metrics measured by the assessment."
+    }
+  },
+  "required": ["id", "name", "description"],
+  "additionalProperties": false,
+  "$defs": {
+    "CriterionDeclaration": {
+      "title": "Criterion Declaration",
+      "description": "Declares a criterion used in the assessment.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The unique identifier of the criterion."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The short name of the criterion."
+        },
+        "description": {
+          "type": "string",
+          "description": "A description of the criterion."
+        },
+        "reference": {
+          "type": "string",
+          "description": "A reference to the source of the criterion, such as a standard, clause or document."
+        },
+        "thresholdValues": {
+          "type": "string",
+          "description": "The threshold value or values that must be met to satisfy the criterion."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Draft", "Provisional", "Approved"],
+          "default": "Draft",
+          "description": "The lifecycle status of the criterion."
+        }
+      },
+      "required": ["id", "name", "description"],
+      "additionalProperties": false
+    },
+    "PerformanceMetricDeclaration": {
+      "title": "Performance Metric Declaration",
+      "description": "Declares a performance metric measured by the assessment.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The unique identifier of the metric."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The short name of the metric."
+        },
+        "description": {
+          "type": "string",
+          "description": "A description of the metric."
+        },
+        "resultType": {
+          "type": "string",
+          "enum": ["Determination", "Measure", "Score" ],
+          "description": "The type of result that this metric covers."
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]{2,3}$",
+          "description": "The unit of measure, as a UN/ECE Recommendation 20 unit code (for example KGM, LTR, C62)."
+        },
+        "aggregationMethod": {
+          "type": "string",
+          "minLength": 1,
+          "examples": ["latest", "sum", "weighted-average"],
+          "description": "How values of the metric are aggregated. Open-ended: common values are latest, sum and weighted-average, but other values are allowed."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Draft", "Provisional", "Approved"],
+          "default": "Draft",
+          "description": "The lifecycle status of the metric."
+        }
+      },
+      "required": ["id", "name", "description"],
+      "additionalProperties": false
+    }
+  }
+}
