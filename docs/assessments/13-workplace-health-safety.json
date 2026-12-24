@@ -1,0 +1,79 @@
+{
+  "id": "AU-ASMT-13",
+  "name": "Workplace Health and Safety",
+  "description": "Whether the business provides a safe workplace: WHS compliance and planning, induction and training, first aid, safe yards and machinery, and health and wellbeing support. Based on AWSS 3.1. References: AWSS 3.1.1-3.1.7, 3.2.2.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-13-C1",
+      "name": "WHS compliance and plan",
+      "description": "State and national WHS law complied with; a WHS plan implemented and reviewed.",
+      "reference": "AWSS 3.1.1-3.1.2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-13-C2",
+      "name": "Induction and training",
+      "description": "All personnel inducted for all farm sites and trained to operate machinery and equipment.",
+      "reference": "AWSS 3.1.3, 3.2.2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-13-C3",
+      "name": "First aid planning",
+      "description": "Trained first aid officers identified; first aid resources accessible and maintained.",
+      "reference": "AWSS 3.1.4-3.1.5",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-13-C4",
+      "name": "Safe yards, facilities and machinery",
+      "description": "Facilities, infrastructure, equipment and machinery regularly inspected and maintained.",
+      "reference": "AWSS 3.1.7",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-13-C5",
+      "name": "Health and wellbeing support",
+      "description": "Staff supported to access physical and mental health services.",
+      "reference": "AWSS 3.1.6",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-13-P1",
+      "name": "WHS compliance and plan conformance",
+      "description": "Whether criterion AU-ASMT-13-C1 is met. Allowed values: MET, NOT_MET. Source: AWSS 3.1.1-3.1.2.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-13-P2",
+      "name": "Induction and training conformance",
+      "description": "Whether criterion AU-ASMT-13-C2 is met. Allowed values: MET, NOT_MET. Source: AWSS 3.1.3, 3.2.2.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-13-P3",
+      "name": "First aid planning conformance",
+      "description": "Whether criterion AU-ASMT-13-C3 is met. Allowed values: MET, NOT_MET. Source: AWSS 3.1.4-3.1.5.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-13-P4",
+      "name": "Safe yards, facilities and machinery conformance",
+      "description": "Whether criterion AU-ASMT-13-C4 is met. Allowed values: MET, NOT_MET. Source: AWSS 3.1.7.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-13-P5",
+      "name": "Health and wellbeing support conformance",
+      "description": "Whether criterion AU-ASMT-13-C5 is met. Allowed values: MET, NOT_MET. Source: AWSS 3.1.6.",
+      "resultType": "Determination",
+      "status": "Draft"
+    }
+  ]
+}

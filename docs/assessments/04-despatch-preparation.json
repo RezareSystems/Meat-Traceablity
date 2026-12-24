@@ -1,0 +1,88 @@
+{
+  "id": "AU-ASMT-04",
+  "name": "Preparation of Livestock for Despatch",
+  "description": "Ensures livestock are fit to travel and are assembled and transported with minimal stress and contamination: fitness to travel, curfews, safe yards and ramps, transporter selection and journey length. Checked for each consignment. Based on LPA Element 4. References: LPA Element 4; AWSS 2.4.2-2.4.4.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-04-C1",
+      "name": "Fitness to travel",
+      "description": "Only animals fit for travel are selected; no sick or injured animals consigned.",
+      "reference": "LPA El.4 checklist 2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-C2",
+      "name": "Curfews and bobby calf requirements",
+      "description": "Pre-consignment curfews enforced for slaughter stock; bobby calves prepared per the Bobby Calf NVD.",
+      "reference": "LPA El.4 checklist 4, 6",
+      "thresholdValues": "Slaughter cattle: curfew of at least 6 hours; sheep and goats: at least 12 hours dry (unless the customer specifies otherwise). Bobby calves: 5 to 30 days old, fed within 6 hours of transport, transported for less than 12 hours",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-C3",
+      "name": "Yard and ramp safety and compliance",
+      "description": "Vehicles inspected before loading; ramps and forcing pens comply with AS 5340:2020.",
+      "reference": "LPA El.4 checklist 3; AWSS 2.4.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-C4",
+      "name": "Transporter selection and transport records",
+      "description": "Transporters operate under a recognised QA program or meet transport safety standards; transport details recorded (vehicle registration, key times).",
+      "reference": "LPA El.4 checklist 1, 5; AWSS 2.4.3",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-C5",
+      "name": "Journey length",
+      "description": "Journey duration is recorded and within land transport limits for the class of stock.",
+      "reference": "Proposed: limits per Australian Animal Welfare Standards (land transport) - to confirm; not covered by LPA",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-04-P1",
+      "name": "Fitness to travel conformance",
+      "description": "Whether criterion AU-ASMT-04-C1 is met. Allowed values: MET, NOT_MET. Source: LPA El.4 checklist 2.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-P2",
+      "name": "Curfews and bobby calf requirements conformance",
+      "description": "Whether criterion AU-ASMT-04-C2 is met. Allowed values: MET, NOT_MET. Source: LPA El.4 checklist 4, 6.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-P3",
+      "name": "Yard and ramp safety and compliance conformance",
+      "description": "Whether criterion AU-ASMT-04-C3 is met. Allowed values: MET, NOT_MET. Source: LPA El.4 checklist 3; AWSS 2.4.4.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-P4",
+      "name": "Transporter selection and transport records conformance",
+      "description": "Whether criterion AU-ASMT-04-C4 is met. Allowed values: MET, NOT_MET. Source: LPA El.4 checklist 1, 5; AWSS 2.4.3.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-P5",
+      "name": "Journey length conformance",
+      "description": "Whether criterion AU-ASMT-04-C5 is met. Allowed values: MET, NOT_MET. Source: Proposed: limits per Australian Animal Welfare Standards (land transport) - to confirm; not covered by LPA.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-P6",
+      "name": "Journey duration",
+      "description": "Time from loading to unloading for the consignment. Reports on criterion AU-ASMT-04-C5.",
+      "resultType": "Measure",
+      "unit": "HUR",
+      "status": "Draft"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "AU-ASMT-06",
+  "name": "Biosecurity Controls",
+  "description": "Minimises the risk of disease entering, spreading on or leaving the property: a farm biosecurity plan, the health status of incoming stock, monitoring and reporting, control of people and vehicles, and compliance with movement restrictions. Based on LPA Element 6. References: LPA Element 6; AWSS 4.3.1-4.3.4.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-06-C1",
+      "name": "Farm biosecurity plan",
+      "description": "A documented Farm Biosecurity Plan for the PIC covering livestock introductions, people, vehicles and equipment, and disease prevention.",
+      "reference": "LPA El.6 checklist 1; AWSS 4.3.2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-06-C2",
+      "name": "Incoming livestock health status",
+      "description": "Incoming livestock have a known health status (e.g. health declaration) and are inspected and isolated on arrival.",
+      "reference": "LPA El.6 checklist 2-3",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-06-C3",
+      "name": "Monitoring and reporting",
+      "description": "Livestock inspected regularly; straying minimised; unusual disease or deaths reported to a vet or animal health officer.",
+      "reference": "LPA El.6 checklist 4-6; AWSS 4.3.3-4.3.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-06-C4",
+      "name": "People, vehicle and equipment control",
+      "description": "People, vehicles and equipment entering the property are controlled and recorded where practical.",
+      "reference": "LPA El.6 checklist 7",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-06-C5",
+      "name": "Movement restriction compliance",
+      "description": "Biosecurity legislation complied with; no movements in breach of quarantine, disease or tick zone restrictions.",
+      "reference": "AWSS 4.3.1",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-06-P1",
+      "name": "Farm biosecurity plan conformance",
+      "description": "Whether criterion AU-ASMT-06-C1 is met. Allowed values: MET, NOT_MET. Source: LPA El.6 checklist 1; AWSS 4.3.2.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-06-P2",
+      "name": "Incoming livestock health status conformance",
+      "description": "Whether criterion AU-ASMT-06-C2 is met. Allowed values: MET, NOT_MET. Source: LPA El.6 checklist 2-3.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-06-P3",
+      "name": "Monitoring and reporting conformance",
+      "description": "Whether criterion AU-ASMT-06-C3 is met. Allowed values: MET, NOT_MET. Source: LPA El.6 checklist 4-6; AWSS 4.3.3-4.3.4.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-06-P4",
+      "name": "People, vehicle and equipment control conformance",
+      "description": "Whether criterion AU-ASMT-06-C4 is met. Allowed values: MET, NOT_MET. Source: LPA El.6 checklist 7.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-06-P5",
+      "name": "Movement restriction compliance conformance",
+      "description": "Whether criterion AU-ASMT-06-C5 is met. Allowed values: MET, NOT_MET. Source: AWSS 4.3.1.",
+      "resultType": "Determination",
+      "status": "Draft"
+    }
+  ]
+}

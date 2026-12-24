@@ -1,0 +1,88 @@
+{
+  "id": "AU-ASMT-05",
+  "name": "Provenance, Traceability and Movement Record Keeping",
+  "description": "Ensures livestock movements on and off the property are recorded so animals can be traced: vendor declarations, NLIS identification and database transfers, checks of incoming stock declarations, and lifetime traceability of each animal. Based on LPA Element 5 (Livestock transactions and movements). References: LPA Element 5; AWSS 5.2.1-5.2.4.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-05-C1",
+      "name": "Vendor declarations",
+      "description": "An LPA NVD accompanies every movement off the property, is completed accurately and kept on file.",
+      "reference": "LPA El.5 checklist 1-2; AWSS 5.2.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-C2",
+      "name": "NLIS identification",
+      "description": "Animals are identified with NLIS-approved devices; systems identify individual animals and mobs.",
+      "reference": "LPA El.5 checklist 3, 8; AWSS 5.2.2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-C3",
+      "name": "NLIS movement recording",
+      "description": "The NLIS database is updated for all movements onto the PIC.",
+      "reference": "LPA El.5 checklist 7; AWSS 5.2.3",
+      "thresholdValues": "Within 2 days of arrival",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-C4",
+      "name": "Incoming stock declaration checks",
+      "description": "Records of introduced livestock (vendor, address, PIC, NVD) kept and checked; animals bought within WHP/ESI recorded; declarations reconcile with on-farm records.",
+      "reference": "LPA El.5 checklist 4-6",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-C5",
+      "name": "Lifetime traceability",
+      "description": "Each animal has a complete, reconciled lifetime NLIS movement record.",
+      "reference": "",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-05-P1",
+      "name": "Vendor declarations conformance",
+      "description": "Whether criterion AU-ASMT-05-C1 is met. Allowed values: MET, NOT_MET. Source: LPA El.5 checklist 1-2; AWSS 5.2.4.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P2",
+      "name": "NLIS identification conformance",
+      "description": "Whether criterion AU-ASMT-05-C2 is met. Allowed values: MET, NOT_MET. Source: LPA El.5 checklist 3, 8; AWSS 5.2.2.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P3",
+      "name": "NLIS movement recording conformance",
+      "description": "Whether criterion AU-ASMT-05-C3 is met. Allowed values: MET, NOT_MET. Source: LPA El.5 checklist 7; AWSS 5.2.3.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P4",
+      "name": "Incoming stock declaration checks conformance",
+      "description": "Whether criterion AU-ASMT-05-C4 is met. Allowed values: MET, NOT_MET. Source: LPA El.5 checklist 4-6.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P5",
+      "name": "Lifetime traceability conformance",
+      "description": "Whether criterion AU-ASMT-05-C5 is met. Allowed values: MET, NOT_MET.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P6",
+      "name": "Days to NLIS movement record",
+      "description": "Days between livestock arrival and the NLIS database update. Reports on criterion AU-ASMT-05-C3.",
+      "resultType": "Measure",
+      "unit": "DAY",
+      "status": "Draft"
+    }
+  ]
+}

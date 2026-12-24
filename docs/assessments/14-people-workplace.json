@@ -1,0 +1,65 @@
+{
+  "id": "AU-ASMT-14",
+  "name": "People in the Workplace",
+  "description": "Whether the business treats its people fairly and supports their development: compliance with employment law and awards, leave, anti-discrimination, reviews and professional development, and a code of conduct. Based on AWSS 3.2, 3.3 and 4.4. References: AWSS 3.2.1-3.2.5, 3.3.1-3.3.4, 4.4.1.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-14-C1",
+      "name": "Employment law and awards",
+      "description": "Fair wage laws and awards complied with; staff can take leave and holidays as required.",
+      "reference": "AWSS 3.3.1-3.3.2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-14-C2",
+      "name": "Anti-discrimination and diversity",
+      "description": "Anti-discrimination laws complied with; workplace diversity supported.",
+      "reference": "AWSS 3.3.3-3.3.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-14-C3",
+      "name": "Reviews and professional development",
+      "description": "Personnel competent for their roles; development opportunities and annual performance reviews provided.",
+      "reference": "AWSS 3.2.1, 3.2.3-3.2.5",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-14-C4",
+      "name": "Code of conduct",
+      "description": "An industry code of conduct is adhered to.",
+      "reference": "AWSS 4.4.1",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-14-P1",
+      "name": "Employment law and awards conformance",
+      "description": "Whether criterion AU-ASMT-14-C1 is met. Allowed values: MET, NOT_MET. Source: AWSS 3.3.1-3.3.2.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-14-P2",
+      "name": "Anti-discrimination and diversity conformance",
+      "description": "Whether criterion AU-ASMT-14-C2 is met. Allowed values: MET, NOT_MET. Source: AWSS 3.3.3-3.3.4.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-14-P3",
+      "name": "Reviews and professional development conformance",
+      "description": "Whether criterion AU-ASMT-14-C3 is met. Allowed values: MET, NOT_MET. Source: AWSS 3.2.1, 3.2.3-3.2.5.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-14-P4",
+      "name": "Code of conduct conformance",
+      "description": "Whether criterion AU-ASMT-14-C4 is met. Allowed values: MET, NOT_MET. Source: AWSS 4.4.1.",
+      "resultType": "Determination",
+      "status": "Draft"
+    }
+  ]
+}

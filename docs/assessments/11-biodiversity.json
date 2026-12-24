@@ -1,0 +1,59 @@
+{
+  "id": "AU-ASMT-11",
+  "name": "Biodiversity",
+  "description": "Management of biodiversity on the property: control of invasive species and care of native vegetation and ecological communities, with tree cover and ecological condition metrics. Based on AWSS 1.4 and NPF metrics. References: AWSS 1.4.1-1.4.4; NPF Tree Cover, Ecological Condition.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-11-C1",
+      "name": "Invasive species management",
+      "description": "Invasive species are managed to minimise impacts on biodiversity, soil, native species and productivity.",
+      "reference": "AWSS 1.4.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-11-C2",
+      "name": "Native vegetation and ecological communities",
+      "description": "Flora monitored and managed for diversity; adverse effects on ecological communities assessed and mitigated; natural resource management law complied with.",
+      "reference": "AWSS 1.4.1-1.4.3",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-11-P1",
+      "name": "Invasive species management conformance",
+      "description": "Whether criterion AU-ASMT-11-C1 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.4.4.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-11-P2",
+      "name": "Native vegetation and ecological communities conformance",
+      "description": "Whether criterion AU-ASMT-11-C2 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.4.1-1.4.3.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-11-P3",
+      "name": "Tree Cover score",
+      "description": "Closeness of woody vegetation extent to broad ecosystem type benchmarks (native and exotic). Unit: NPF metric score. Reports on criterion AU-ASMT-11-C2. Source: NPF Tree Cover.",
+      "resultType": "Score",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-11-P4",
+      "name": "Ecological Condition score",
+      "description": "Area-weighted condition of ecosystem types against their pre-European reference state (field verified; NPF hurdle metric). Unit: NPF metric score. Reports on criterion AU-ASMT-11-C2. Source: NPF Ecological Condition.",
+      "resultType": "Score",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-11-P5",
+      "name": "Native vs exotic vegetation",
+      "description": "Share of vegetation that is native rather than exotic. Reports on criterion AU-ASMT-11-C2.",
+      "resultType": "Measure",
+      "unit": "P1",
+      "status": "Draft"
+    }
+  ]
+}

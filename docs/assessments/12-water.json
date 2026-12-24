@@ -1,0 +1,72 @@
+{
+  "id": "AU-ASMT-12",
+  "name": "Water",
+  "description": "Management of water on the property: efficient water use, healthy waterways and riparian zones, erosion control, and nutrient and contaminant management, with water use and nitrogen and phosphorus intensity metrics. Based on AWSS 1.5 and NPF metrics. References: AWSS 1.5.1-1.5.2, 1.2.5; NPF Water Use, Fertiliser Use, Aquatic Condition.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-12-C1",
+      "name": "Water use efficiency",
+      "description": "Strategies are implemented to optimise water use efficiency.",
+      "reference": "AWSS 1.5.2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-12-C2",
+      "name": "Healthy waterways, riparian zones and erosion",
+      "description": "Strategies support healthy waterways (e.g. riparian plantings) and protect them from erosion.",
+      "reference": "AWSS 1.5.1",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-12-C3",
+      "name": "Nutrient and contaminant management",
+      "description": "Fertiliser and pesticide applied per registration and label, limiting nutrient and contaminant run-off.",
+      "reference": "AWSS 1.2.5",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-12-P1",
+      "name": "Water use efficiency conformance",
+      "description": "Whether criterion AU-ASMT-12-C1 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.5.2.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-12-P2",
+      "name": "Healthy waterways, riparian zones and erosion conformance",
+      "description": "Whether criterion AU-ASMT-12-C2 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.5.1.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-12-P3",
+      "name": "Nutrient and contaminant management conformance",
+      "description": "Whether criterion AU-ASMT-12-C3 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.2.5.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-12-P4",
+      "name": "Water use intensity",
+      "description": "Water used in production (stock drinking water, irrigation of fodder) per kg of wool (greasy or clean). Unit: L / kg wool (greasy or clean). Reports on criterion AU-ASMT-12-C1. Source: NPF Water Use Intensity.",
+      "resultType": "Measure",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-12-P5",
+      "name": "Fertiliser N and P use intensity",
+      "description": "Nitrogen and phosphorus applied per kg of wool (greasy or clean). Unit: kg N+P / kg wool (greasy or clean). Reports on criterion AU-ASMT-12-C3. Source: NPF Fertiliser Use Intensity; Proposed in review.",
+      "resultType": "Measure",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-12-P6",
+      "name": "Aquatic Condition score",
+      "description": "Riparian tree cover or ground cover against benchmarks; N/A where no watercourses. Unit: NPF metric score. Reports on criterion AU-ASMT-12-C2. Source: NPF Aquatic Condition.",
+      "resultType": "Score",
+      "status": "Draft"
+    }
+  ]
+}

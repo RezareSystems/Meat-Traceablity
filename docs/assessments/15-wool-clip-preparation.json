@@ -1,0 +1,79 @@
+{
+  "id": "AU-ASMT-15",
+  "name": "Wool Clip Preparation",
+  "description": "Whether the wool clip is prepared, classed, packed and declared to industry standards and kept free of contamination: shed preparation, dark fibre and contamination mitigation, classing and bale marking, and declarations and digital records. Based on AWSS 5.1 and 5.2. References: AWSS 5.1.1-5.1.10, 5.2.5, 5.2.7-5.2.11.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-15-C1",
+      "name": "Shed and pre-shearing preparation",
+      "description": "Shearing shed inspected and prepared; responsibilities communicated to shearers and wool handlers; stock off feed and water as agreed.",
+      "reference": "AWSS 5.1.2-5.1.6",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-15-C2",
+      "name": "Contamination and dark fibre mitigation",
+      "description": "Dark and medullated fibre risk mitigated (e.g. crutching); contamination avoided; shedding-breed contact and marking substances declared and handled.",
+      "reference": "AWSS 5.1.1, 5.1.3, 5.1.7, 5.1.9",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-15-C3",
+      "name": "Classing, packaging and bale marking",
+      "description": "Bales prepared by a registered wool classer, packed in compliant eBales, and marked per the Code of Practice.",
+      "reference": "AWSS 5.1.8, 5.1.10, 5.2.11",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-15-C4",
+      "name": "Declarations and digital records",
+      "description": "National Wool Declaration completed; WoolClip account, digital Wool Book and eBale IDs recorded.",
+      "reference": "AWSS 5.2.7-5.2.10",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-15-C5",
+      "name": "Withholding periods respected",
+      "description": "Wool harvested outside any animal treatment withholding period.",
+      "reference": "AWSS 5.2.5",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-15-P1",
+      "name": "Shed and pre-shearing preparation conformance",
+      "description": "Whether criterion AU-ASMT-15-C1 is met. Allowed values: MET, NOT_MET. Source: AWSS 5.1.2-5.1.6.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-15-P2",
+      "name": "Contamination and dark fibre mitigation conformance",
+      "description": "Whether criterion AU-ASMT-15-C2 is met. Allowed values: MET, NOT_MET. Source: AWSS 5.1.1, 5.1.3, 5.1.7, 5.1.9.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-15-P3",
+      "name": "Classing, packaging and bale marking conformance",
+      "description": "Whether criterion AU-ASMT-15-C3 is met. Allowed values: MET, NOT_MET. Source: AWSS 5.1.8, 5.1.10, 5.2.11.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-15-P4",
+      "name": "Declarations and digital records conformance",
+      "description": "Whether criterion AU-ASMT-15-C4 is met. Allowed values: MET, NOT_MET. Source: AWSS 5.2.7-5.2.10.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-15-P5",
+      "name": "Withholding periods respected conformance",
+      "description": "Whether criterion AU-ASMT-15-C5 is met. Allowed values: MET, NOT_MET. Source: AWSS 5.2.5.",
+      "resultType": "Determination",
+      "status": "Draft"
+    }
+  ]
+}

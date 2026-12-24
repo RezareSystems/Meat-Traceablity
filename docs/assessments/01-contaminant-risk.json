@@ -1,0 +1,66 @@
+{
+  "id": "AU-ASMT-01",
+  "name": "Contaminant Risk Management",
+  "description": "Ensures livestock sold from the property do not carry unacceptable chemical residues or physical contaminants. Contamination risks on the property are assessed and mapped, and stock are kept away from contamination sources and injury hazards. Based on LPA Element 1 (Property risk assessment). References: LPA Element 1; AWSS 1.1.1, 2.1.4.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-01-C1",
+      "name": "Property risk assessment and map",
+      "description": "A documented risk assessment and property map identifying contamination sources (organochlorine history, treated timber, old dip or spray sites, dumps, chemical storage, transformers), updated when land use changes.",
+      "reference": "LPA El.1 checklist 1-8; AWSS 1.1.1",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-01-C2",
+      "name": "Contaminant risk management plan",
+      "description": "Livestock are kept away from identified contamination sources, and animals that may have been exposed are identified and managed.",
+      "reference": "LPA El.1; AWSS 2.1.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-01-C3",
+      "name": "Physical contaminant control",
+      "description": "Sources of physical contaminants (e.g. broken needles, wire) are identified and controlled, and exposed animals recorded.",
+      "reference": "LPA El.1 checklist 9",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-01-C4",
+      "name": "Recycled water exposure (cattle)",
+      "description": "Recycled water treated to LRV 4.0 (or 3.0 with fresh drinking water); exposed cattle identified and declared.",
+      "reference": "",
+      "thresholdValues": "LRV 4.0, or LRV 3.0 with fresh drinking water",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-01-P1",
+      "name": "Property risk assessment and map conformance",
+      "description": "Whether criterion AU-ASMT-01-C1 is met. Allowed values: MET, NOT_MET. Source: LPA El.1 checklist 1-8; AWSS 1.1.1.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-01-P2",
+      "name": "Contaminant risk management plan conformance",
+      "description": "Whether criterion AU-ASMT-01-C2 is met. Allowed values: MET, NOT_MET. Source: LPA El.1; AWSS 2.1.4.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-01-P3",
+      "name": "Physical contaminant control conformance",
+      "description": "Whether criterion AU-ASMT-01-C3 is met. Allowed values: MET, NOT_MET. Source: LPA El.1 checklist 9.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-01-P4",
+      "name": "Recycled water exposure (cattle) conformance",
+      "description": "Whether criterion AU-ASMT-01-C4 is met. Allowed values: MET, NOT_MET.",
+      "resultType": "Determination",
+      "status": "Draft"
+    }
+  ]
+}

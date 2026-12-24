@@ -1,0 +1,51 @@
+{
+  "id": "AU-ASMT-03",
+  "name": "Livestock Feed Management",
+  "description": "Ensures livestock are not exposed to unacceptable residues or contaminants through feed, fodder, grain or pasture: vendor declarations for introduced feed, management of chemically treated crops and pasture, and keeping animal products out of feed. Based on LPA Element 3 (Stock foods, fodder crops, grain and pasture treatments). References: LPA Element 3; AWSS 5.2.6.",
+  "criteria": [
+    {
+      "id": "AU-ASMT-03-C1",
+      "name": "Stock feed vendor declarations",
+      "description": "All introduced fodder and supplements are documented and come with a Commodity Vendor Declaration (CVD).",
+      "reference": "LPA El.3 checklist 7; AWSS 5.2.6",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-03-C2",
+      "name": "Feed and pasture contaminant and residue management",
+      "description": "Chemical treatments of crops, pasture and feed are recorded (incl. WHP and grazing withholding); treated areas mapped; livestock accessing treated paddocks identified; feed of unknown residue status held back.",
+      "reference": "LPA El.3 checklist 1-6, 9",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-03-C3",
+      "name": "No animal products in feed",
+      "description": "No restricted animal material fed, except approved exemptions; state ruminant feed ban met.",
+      "reference": "LPA El.3 checklist 8",
+      "status": "Draft"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "AU-ASMT-03-P1",
+      "name": "Stock feed vendor declarations conformance",
+      "description": "Whether criterion AU-ASMT-03-C1 is met. Allowed values: MET, NOT_MET. Source: LPA El.3 checklist 7; AWSS 5.2.6.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-03-P2",
+      "name": "Feed and pasture contaminant and residue management conformance",
+      "description": "Whether criterion AU-ASMT-03-C2 is met. Allowed values: MET, NOT_MET. Source: LPA El.3 checklist 1-6, 9.",
+      "resultType": "Determination",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-03-P3",
+      "name": "No animal products in feed conformance",
+      "description": "Whether criterion AU-ASMT-03-C3 is met. Allowed values: MET, NOT_MET. Source: LPA El.3 checklist 8.",
+      "resultType": "Determination",
+      "status": "Draft"
+    }
+  ]
+}
