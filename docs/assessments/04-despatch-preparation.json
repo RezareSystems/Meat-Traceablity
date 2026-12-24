@@ -1,0 +1,190 @@
+{
+  "type": "ConformanceAssessment",
+  "id": "AU-ASMT-04",
+  "name": "Preparation of Livestock for Despatch",
+  "description": "Ensures livestock are fit to travel and are assembled and transported with minimal stress and contamination: fitness to travel, curfews, safe yards and ramps, transporter selection and journey length. Checked for each consignment. Based on LPA Element 4.",
+  "object-type": "Facility",
+  "conformity-topics": [
+    {
+      "id": "AU-EXT-WEL",
+      "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
+      "uri": null
+    },
+    {
+      "id": "10.05",
+      "name": "Sanitary and Phytosanitary Measures",
+      "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
+    },
+    {
+      "id": "04.05",
+      "name": "Standards Adherence",
+      "uri": "https://vocabulary.uncefact.org/conformity-topics/standards-adherence"
+    }
+  ],
+  "status": "Draft",
+  "references": "LPA Element 4; AWSS 2.4.2-2.4.4",
+  "criteria": [
+    {
+      "id": "AU-ASMT-04-C1",
+      "name": "Fitness to travel",
+      "description": "Only animals fit for travel are selected; no sick or injured animals consigned.",
+      "conformity-topics": [
+        {
+          "id": "AU-EXT-WEL",
+          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
+          "uri": null
+        },
+        {
+          "id": "10.05",
+          "name": "Sanitary and Phytosanitary Measures",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
+        }
+      ],
+      "reference": "LPA El.4 checklist 2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-C2",
+      "name": "Curfews and bobby calf requirements",
+      "description": "Pre-consignment curfews enforced for slaughter stock; bobby calves prepared per the Bobby Calf NVD.",
+      "conformity-topics": [
+        {
+          "id": "AU-EXT-WEL",
+          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
+          "uri": null
+        },
+        {
+          "id": "10.05",
+          "name": "Sanitary and Phytosanitary Measures",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
+        }
+      ],
+      "reference": "LPA El.4 checklist 4, 6",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-C3",
+      "name": "Yard and ramp safety and compliance",
+      "description": "Vehicles inspected before loading; ramps and forcing pens comply with AS 5340:2020.",
+      "conformity-topics": [
+        {
+          "id": "AU-EXT-WEL",
+          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
+          "uri": null
+        }
+      ],
+      "reference": "LPA El.4 checklist 3; AWSS 2.4.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-C4",
+      "name": "Transporter selection and transport records",
+      "description": "Transporters operate under a recognised QA program or meet transport safety standards; transport details recorded (vehicle registration, key times).",
+      "conformity-topics": [
+        {
+          "id": "AU-EXT-WEL",
+          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
+          "uri": null
+        },
+        {
+          "id": "04.05",
+          "name": "Standards Adherence",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/standards-adherence"
+        }
+      ],
+      "reference": "LPA El.4 checklist 1, 5; AWSS 2.4.3",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-C5",
+      "name": "Journey length",
+      "description": "Journey duration is recorded and within land transport limits for the class of stock.",
+      "conformity-topics": [
+        {
+          "id": "AU-EXT-WEL",
+          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
+          "uri": null
+        }
+      ],
+      "reference": "Proposed: limits per Australian Animal Welfare Standards (land transport) - to confirm; not covered by LPA",
+      "status": "Proposed"
+    }
+  ],
+  "assessed-performance": [
+    {
+      "id": "AU-ASMT-04-P1",
+      "name": "Fitness to travel conformance",
+      "criterion": "AU-ASMT-04-C1",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-04-C1 is met.",
+      "source": "LPA El.4 checklist 2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-P2",
+      "name": "Curfews and bobby calf requirements conformance",
+      "criterion": "AU-ASMT-04-C2",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-04-C2 is met.",
+      "source": "LPA El.4 checklist 4, 6",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-P3",
+      "name": "Yard and ramp safety and compliance conformance",
+      "criterion": "AU-ASMT-04-C3",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-04-C3 is met.",
+      "source": "LPA El.4 checklist 3; AWSS 2.4.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-P4",
+      "name": "Transporter selection and transport records conformance",
+      "criterion": "AU-ASMT-04-C4",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-04-C4 is met.",
+      "source": "LPA El.4 checklist 1, 5; AWSS 2.4.3",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-04-P5",
+      "name": "Journey length conformance",
+      "criterion": "AU-ASMT-04-C5",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-04-C5 is met.",
+      "source": "Proposed: limits per Australian Animal Welfare Standards (land transport) - to confirm; not covered by LPA",
+      "status": "Proposed"
+    },
+    {
+      "id": "AU-ASMT-04-P6",
+      "name": "Journey duration",
+      "criterion": "AU-ASMT-04-C5",
+      "result-type": "Measure",
+      "unit": "hours",
+      "description": "Time from loading to unloading for the consignment.",
+      "source": "Proposed in review",
+      "status": "Proposed"
+    }
+  ]
+}

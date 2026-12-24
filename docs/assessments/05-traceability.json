@@ -1,0 +1,190 @@
+{
+  "type": "ConformanceAssessment",
+  "id": "AU-ASMT-05",
+  "name": "Provenance, Traceability and Movement Record Keeping",
+  "description": "Ensures livestock movements on and off the property are recorded so animals can be traced: vendor declarations, NLIS identification and database transfers, checks of incoming stock declarations, and lifetime traceability of each animal. Based on LPA Element 5 (Livestock transactions and movements).",
+  "object-type": "Facility",
+  "conformity-topics": [
+    {
+      "id": "05.06",
+      "name": "Origin Tracking",
+      "uri": "https://vocabulary.uncefact.org/conformity-topics/origin-tracking"
+    },
+    {
+      "id": "04.06",
+      "name": "Supply Chain Traceability",
+      "uri": "https://vocabulary.uncefact.org/conformity-topics/supply-chain-traceability"
+    },
+    {
+      "id": "10.05",
+      "name": "Sanitary and Phytosanitary Measures",
+      "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
+    }
+  ],
+  "status": "Draft",
+  "references": "LPA Element 5; AWSS 5.2.1-5.2.4",
+  "criteria": [
+    {
+      "id": "AU-ASMT-05-C1",
+      "name": "Vendor declarations",
+      "description": "An LPA NVD accompanies every movement off the property, is completed accurately and kept on file.",
+      "conformity-topics": [
+        {
+          "id": "05.06",
+          "name": "Origin Tracking",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/origin-tracking"
+        },
+        {
+          "id": "04.06",
+          "name": "Supply Chain Traceability",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/supply-chain-traceability"
+        }
+      ],
+      "reference": "LPA El.5 checklist 1-2; AWSS 5.2.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-C2",
+      "name": "NLIS identification",
+      "description": "Animals are identified with NLIS-approved devices; systems identify individual animals and mobs.",
+      "conformity-topics": [
+        {
+          "id": "04.06",
+          "name": "Supply Chain Traceability",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/supply-chain-traceability"
+        }
+      ],
+      "reference": "LPA El.5 checklist 3, 8; AWSS 5.2.2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-C3",
+      "name": "NLIS movement recording",
+      "description": "The NLIS database is updated for all movements onto the PIC.",
+      "conformity-topics": [
+        {
+          "id": "05.06",
+          "name": "Origin Tracking",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/origin-tracking"
+        }
+      ],
+      "reference": "LPA El.5 checklist 7; AWSS 5.2.3; was AU-CONF-TRAC-02",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-C4",
+      "name": "Incoming stock declaration checks",
+      "description": "Records of introduced livestock (vendor, address, PIC, NVD) kept and checked; animals bought within WHP/ESI recorded; declarations reconcile with on-farm records.",
+      "conformity-topics": [
+        {
+          "id": "05.06",
+          "name": "Origin Tracking",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/origin-tracking"
+        },
+        {
+          "id": "10.05",
+          "name": "Sanitary and Phytosanitary Measures",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
+        }
+      ],
+      "reference": "LPA El.5 checklist 4-6; was AU-CONF-SAFE-06",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-C5",
+      "name": "Lifetime traceability",
+      "description": "Each animal has a complete, reconciled lifetime NLIS movement record.",
+      "conformity-topics": [
+        {
+          "id": "04.06",
+          "name": "Supply Chain Traceability",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/supply-chain-traceability"
+        },
+        {
+          "id": "05.06",
+          "name": "Origin Tracking",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/origin-tracking"
+        }
+      ],
+      "reference": "Was AU-CONF-TRAC-01",
+      "status": "Draft"
+    }
+  ],
+  "assessed-performance": [
+    {
+      "id": "AU-ASMT-05-P1",
+      "name": "Vendor declarations conformance",
+      "criterion": "AU-ASMT-05-C1",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-05-C1 is met.",
+      "source": "LPA El.5 checklist 1-2; AWSS 5.2.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P2",
+      "name": "NLIS identification conformance",
+      "criterion": "AU-ASMT-05-C2",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-05-C2 is met.",
+      "source": "LPA El.5 checklist 3, 8; AWSS 5.2.2",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P3",
+      "name": "NLIS movement recording conformance",
+      "criterion": "AU-ASMT-05-C3",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-05-C3 is met.",
+      "source": "LPA El.5 checklist 7; AWSS 5.2.3; was AU-CONF-TRAC-02",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P4",
+      "name": "Incoming stock declaration checks conformance",
+      "criterion": "AU-ASMT-05-C4",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-05-C4 is met.",
+      "source": "LPA El.5 checklist 4-6; was AU-CONF-SAFE-06",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P5",
+      "name": "Lifetime traceability conformance",
+      "criterion": "AU-ASMT-05-C5",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-05-C5 is met.",
+      "source": "Was AU-CONF-TRAC-01",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-05-P6",
+      "name": "Days to NLIS movement record",
+      "criterion": "AU-ASMT-05-C3",
+      "result-type": "Measure",
+      "unit": "days",
+      "description": "Days between livestock arrival and the NLIS database update.",
+      "source": "Was AU-ASMT-TRAC-01-P3",
+      "status": "Proposed"
+    }
+  ]
+}

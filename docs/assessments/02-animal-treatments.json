@@ -1,0 +1,185 @@
+{
+  "type": "ConformanceAssessment",
+  "id": "AU-ASMT-02",
+  "name": "Safe and Responsible Animal Treatments",
+  "description": "Ensures animal treatments and farm chemicals are used safely and responsibly so that livestock are free of unacceptable residues: competent people, chemical inventory and storage, label-compliant use with treatment records, appropriate disposal and antimicrobial stewardship. The competency criterion also concerns the people responsible. Based on LPA Element 2.",
+  "object-type": "Facility",
+  "conformity-topics": [
+    {
+      "id": "04.05",
+      "name": "Standards Adherence",
+      "uri": "https://vocabulary.uncefact.org/conformity-topics/standards-adherence"
+    },
+    {
+      "id": "04.03",
+      "name": "Substance Control",
+      "uri": "https://vocabulary.uncefact.org/conformity-topics/substance-control"
+    },
+    {
+      "id": "10.05",
+      "name": "Sanitary and Phytosanitary Measures",
+      "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
+    }
+  ],
+  "status": "Draft",
+  "references": "LPA Element 2; AWSS 1.2.1-1.2.6, 2.1.3",
+  "criteria": [
+    {
+      "id": "AU-ASMT-02-C1",
+      "name": "Responsible and competent persons",
+      "description": "A person is responsible for chemical use; treatments are given only by trained, competent people (chemical users course within 5 years).",
+      "conformity-topics": [
+        {
+          "id": "04.05",
+          "name": "Standards Adherence",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/standards-adherence"
+        }
+      ],
+      "reference": "LPA El.2 checklist 1; AWSS 1.2.1-1.2.2, 2.1.3; was AU-CONF-SAFE-05",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-02-C2",
+      "name": "Chemical inventory and storage",
+      "description": "An inventory of farm chemicals is kept (product, quantity, batch, expiry) and chemicals are stored per label and out of animals' reach.",
+      "conformity-topics": [
+        {
+          "id": "04.03",
+          "name": "Substance Control",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/substance-control"
+        }
+      ],
+      "reference": "LPA El.2 checklist 3; AWSS 1.2.3-1.2.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-02-C3",
+      "name": "Label-compliant use and treatment records",
+      "description": "Treatments follow label or written vet directions, WHP and ESI; HGP rules applied; treatment records kept (date, animal or mob, product, batch, dose, WHP/ESI); equipment cleaned.",
+      "conformity-topics": [
+        {
+          "id": "10.05",
+          "name": "Sanitary and Phytosanitary Measures",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
+        },
+        {
+          "id": "04.03",
+          "name": "Substance Control",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/substance-control"
+        }
+      ],
+      "reference": "LPA El.2 checklist 2, 4, 5, 7; AWSS 1.2.5",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-02-C4",
+      "name": "Appropriate disposal",
+      "description": "Expired chemicals and containers are disposed of as required by law and the label.",
+      "conformity-topics": [
+        {
+          "id": "04.03",
+          "name": "Substance Control",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/substance-control"
+        }
+      ],
+      "reference": "LPA El.2; AWSS 1.2.6",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-02-C5",
+      "name": "Antimicrobial stewardship",
+      "description": "No prophylactic antimicrobial use; no restricted critically important antimicrobials; therapeutic treatments vet-prescribed.",
+      "conformity-topics": [
+        {
+          "id": "10.05",
+          "name": "Sanitary and Phytosanitary Measures",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
+        },
+        {
+          "id": "04.03",
+          "name": "Substance Control",
+          "uri": "https://vocabulary.uncefact.org/conformity-topics/substance-control"
+        }
+      ],
+      "reference": "Was AU-CONF-SAFE-02",
+      "status": "Draft"
+    }
+  ],
+  "assessed-performance": [
+    {
+      "id": "AU-ASMT-02-P1",
+      "name": "Responsible and competent persons conformance",
+      "criterion": "AU-ASMT-02-C1",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-02-C1 is met.",
+      "source": "LPA El.2 checklist 1; AWSS 1.2.1-1.2.2, 2.1.3; was AU-CONF-SAFE-05",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-02-P2",
+      "name": "Chemical inventory and storage conformance",
+      "criterion": "AU-ASMT-02-C2",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-02-C2 is met.",
+      "source": "LPA El.2 checklist 3; AWSS 1.2.3-1.2.4",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-02-P3",
+      "name": "Label-compliant use and treatment records conformance",
+      "criterion": "AU-ASMT-02-C3",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-02-C3 is met.",
+      "source": "LPA El.2 checklist 2, 4, 5, 7; AWSS 1.2.5",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-02-P4",
+      "name": "Appropriate disposal conformance",
+      "criterion": "AU-ASMT-02-C4",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-02-C4 is met.",
+      "source": "LPA El.2; AWSS 1.2.6",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-02-P5",
+      "name": "Antimicrobial stewardship conformance",
+      "criterion": "AU-ASMT-02-C5",
+      "result-type": "Determination",
+      "allowed-values": [
+        "MET",
+        "NOT_MET"
+      ],
+      "description": "Whether criterion AU-ASMT-02-C5 is met.",
+      "source": "Was AU-CONF-SAFE-02",
+      "status": "Draft"
+    },
+    {
+      "id": "AU-ASMT-02-P6",
+      "name": "Agrichemical active ingredient use intensity",
+      "criterion": "AU-ASMT-02-C3",
+      "result-type": "Measure",
+      "unit": "kg or L active ingredient / ha / year",
+      "description": "Quantity of pesticide, herbicide and fungicide active ingredient used, allocated to the livestock enterprise.",
+      "source": "NPF Pesticide/Herbicide/Fungicide Use; Proposed in review",
+      "status": "Proposed (future)"
+    }
+  ]
+}
