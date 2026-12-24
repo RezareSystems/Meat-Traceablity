@@ -1,67 +1,31 @@
 {
-  "type": "ConformanceAssessment",
   "id": "AU-ASMT-16",
   "name": "Pasture-Fed Diet",
-  "description": "Whether animals were raised solely on pasture and forage for their whole lives, without grain supplementation or feedlot confinement. Covers diet only: HGP and antibiotic status are not part of this assessment.",
-  "object-type": "Product",
-  "conformity-topics": [
-    {
-      "id": "04.02",
-      "name": "Quality Performance",
-      "uri": "https://vocabulary.uncefact.org/conformity-topics/quality-performance"
-    },
-    {
-      "id": "AU-EXT-DIET",
-      "name": "Feeding Regime / Pasture-Fed (proposed Australian extension)",
-      "uri": null
-    }
-  ],
-  "status": "Draft",
-  "references": "Pasture-fed standard (e.g. PCAS)",
+  "description": "Whether animals were raised solely on pasture and forage for their whole lives, without grain supplementation or feedlot confinement. Covers diet only: HGP and antibiotic status are not part of this assessment. References: Pasture-fed standard (e.g. PCAS).",
   "criteria": [
     {
       "id": "AU-ASMT-16-C1",
       "name": "Lifetime pasture diet",
       "description": "Lifetime pasture grazing, no grain supplementation and no feedlot confinement. HGP and antibiotic status are not criteria.",
-      "conformity-topics": [
-        {
-          "id": "04.02",
-          "name": "Quality Performance",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/quality-performance"
-        },
-        {
-          "id": "AU-EXT-DIET",
-          "name": "Feeding Regime / Pasture-Fed (proposed Australian extension)",
-          "uri": null
-        }
-      ],
-      "reference": "Pasture-fed standard (e.g. PCAS); was AU-CONF-DIET-01",
+      "reference": "Pasture-fed standard (e.g. PCAS)",
       "status": "Draft"
     }
   ],
-  "assessed-performance": [
+  "metrics": [
     {
       "id": "AU-ASMT-16-P1",
       "name": "Lifetime pasture diet conformance",
-      "criterion": "AU-ASMT-16-C1",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-16-C1 is met.",
-      "source": "Pasture-fed standard (e.g. PCAS); was AU-CONF-DIET-01",
+      "description": "Whether criterion AU-ASMT-16-C1 is met. Allowed values: MET, NOT_MET. Source: Pasture-fed standard (e.g. PCAS).",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-16-P2",
       "name": "Pasture share of lifetime diet",
-      "criterion": "AU-ASMT-16-C1",
-      "result-type": "Measure",
-      "unit": "%",
-      "description": "Share of lifetime diet from pasture and forage.",
-      "source": "Proposed in review",
-      "status": "Proposed"
+      "description": "Share of lifetime diet from pasture and forage. Reports on criterion AU-ASMT-16-C1.",
+      "resultType": "Measure",
+      "unit": "P1",
+      "status": "Draft"
     }
   ]
 }

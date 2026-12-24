@@ -1,11 +1,12 @@
 [
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-01",
     "name": "Contaminant Risk Management",
     "description": "Ensures livestock sold from the property do not carry unacceptable chemical residues or physical contaminants. Contamination risks on the property are assessed and mapped, and stock are kept away from contamination sources and injury hazards. Based on LPA Element 1 (Property risk assessment).",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/01-contaminant-risk.json",
+    "topics": [
       {
         "id": "10.05",
         "name": "Sanitary and Phytosanitary Measures",
@@ -16,17 +17,16 @@
         "name": "Supply Chain Risk Reduction",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/supply-chain-risk-reduction"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/01-contaminant-risk.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-02",
     "name": "Safe and Responsible Animal Treatments",
     "description": "Ensures animal treatments and farm chemicals are used safely and responsibly so that livestock are free of unacceptable residues: competent people, chemical inventory and storage, label-compliant use with treatment records, appropriate disposal and antimicrobial stewardship. The competency criterion also concerns the people responsible. Based on LPA Element 2.",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/02-animal-treatments.json",
+    "topics": [
       {
         "id": "04.05",
         "name": "Standards Adherence",
@@ -42,17 +42,16 @@
         "name": "Sanitary and Phytosanitary Measures",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/02-animal-treatments.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-03",
     "name": "Livestock Feed Management",
     "description": "Ensures livestock are not exposed to unacceptable residues or contaminants through feed, fodder, grain or pasture: vendor declarations for introduced feed, management of chemically treated crops and pasture, and keeping animal products out of feed. Based on LPA Element 3 (Stock foods, fodder crops, grain and pasture treatments).",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/03-feed-management.json",
+    "topics": [
       {
         "id": "10.05",
         "name": "Sanitary and Phytosanitary Measures",
@@ -68,21 +67,20 @@
         "name": "Substance Control",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/substance-control"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/03-feed-management.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-04",
     "name": "Preparation of Livestock for Despatch",
     "description": "Ensures livestock are fit to travel and are assembled and transported with minimal stress and contamination: fitness to travel, curfews, safe yards and ramps, transporter selection and journey length. Checked for each consignment. Based on LPA Element 4.",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/04-despatch-preparation.json",
+    "topics": [
       {
         "id": "AU-EXT-WEL",
         "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
-        "uri": null
+        "uri": "urn:au-ext:animal-welfare"
       },
       {
         "id": "10.05",
@@ -94,17 +92,16 @@
         "name": "Standards Adherence",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/standards-adherence"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/04-despatch-preparation.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-05",
     "name": "Provenance, Traceability and Movement Record Keeping",
     "description": "Ensures livestock movements on and off the property are recorded so animals can be traced: vendor declarations, NLIS identification and database transfers, checks of incoming stock declarations, and lifetime traceability of each animal. Based on LPA Element 5 (Livestock transactions and movements).",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/05-traceability.json",
+    "topics": [
       {
         "id": "05.06",
         "name": "Origin Tracking",
@@ -120,17 +117,16 @@
         "name": "Sanitary and Phytosanitary Measures",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/05-traceability.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-06",
     "name": "Biosecurity Controls",
     "description": "Minimises the risk of disease entering, spreading on or leaving the property: a farm biosecurity plan, the health status of incoming stock, monitoring and reporting, control of people and vehicles, and compliance with movement restrictions. Based on LPA Element 6.",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/06-biosecurity.json",
+    "topics": [
       {
         "id": "10.05",
         "name": "Sanitary and Phytosanitary Measures",
@@ -141,21 +137,20 @@
         "name": "Origin Tracking",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/origin-tracking"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/06-biosecurity.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-07",
     "name": "Animal Welfare, Handling and Health",
     "description": "Ensures livestock are handled and cared for in line with the Australian Animal Welfare Standards and Guidelines: training, husbandry procedures and pain relief, health and mortality records, food, water and shelter, and natural behaviours. The training criterion also concerns the people responsible. Based on LPA Element 7 and the AWSS animal welfare requirements.",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/07-animal-welfare.json",
+    "topics": [
       {
         "id": "AU-EXT-WEL",
         "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
-        "uri": null
+        "uri": "urn:au-ext:animal-welfare"
       },
       {
         "id": "04.05",
@@ -167,33 +162,31 @@
         "name": "Sanitary and Phytosanitary Measures",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/07-animal-welfare.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-08",
     "name": "Carbon Accounting - Emissions and Removals",
     "description": "Whether the producer accounts for the farm's greenhouse gas emissions and removals with a recognised calculator, and the resulting emissions intensity. Based on AWSS 1.6 and the NPF Net GHG Emissions Intensity metric.",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/08-carbon-accounting.json",
+    "topics": [
       {
         "id": "01.01",
         "name": "Greenhouse Gas Emissions",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/greenhouse-gas-emissions"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/08-carbon-accounting.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-09",
     "name": "Deforestation-Free Production",
     "description": "Whether the property's land parcels have been deforested after 31 December 2020, and how forest cover has changed since. Supports EU Deforestation Regulation requirements; also AWSS 1.4.5.",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/09-deforestation-free.json",
+    "topics": [
       {
         "id": "01.05",
         "name": "Ecosystem Preservation",
@@ -204,53 +197,50 @@
         "name": "Forest Conservation",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/forest-conservation"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/09-deforestation-free.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-10",
     "name": "Soil Health",
     "description": "Management of soil health on the property: stocking rates matched to carrying capacity, soil testing with a management plan, and ground cover maintained. Based on AWSS 1.3 and the NPF Ground Cover metric.",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/10-soil-health.json",
+    "topics": [
       {
         "id": "TBC",
         "name": "Soil health topic (code TBC)",
-        "uri": null
+        "uri": "urn:untp-topic-tbc:soil-health"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/10-soil-health.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-11",
     "name": "Biodiversity",
     "description": "Management of biodiversity on the property: control of invasive species and care of native vegetation and ecological communities, with tree cover and ecological condition metrics. Based on AWSS 1.4 and NPF metrics.",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/11-biodiversity.json",
+    "topics": [
       {
         "id": "01.05",
         "name": "Ecosystem Preservation",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/ecosystem-preservation"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/11-biodiversity.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-12",
     "name": "Water",
     "description": "Management of water on the property: efficient water use, healthy waterways and riparian zones, erosion control, and nutrient and contaminant management, with water use and nitrogen and phosphorus intensity metrics. Based on AWSS 1.5 and NPF metrics.",
     "object-type": "Facility",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/12-water.json",
+    "topics": [
       {
         "id": "TBC",
         "name": "Water Conservation (code TBC)",
-        "uri": null
+        "uri": "urn:untp-topic-tbc:water-conservation"
       },
       {
         "id": "01.05",
@@ -262,49 +252,46 @@
         "name": "Substance Control",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/substance-control"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/12-water.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-13",
     "name": "Workplace Health and Safety",
     "description": "Whether the business provides a safe workplace: WHS compliance and planning, induction and training, first aid, safe yards and machinery, and health and wellbeing support. Based on AWSS 3.1.",
     "object-type": "Organisation",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/13-workplace-health-safety.json",
+    "topics": [
       {
         "id": "TBC",
         "name": "Workplace Safety (code TBC)",
-        "uri": null
+        "uri": "urn:untp-topic-tbc:workplace-safety"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/13-workplace-health-safety.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-14",
     "name": "People in the Workplace",
     "description": "Whether the business treats its people fairly and supports their development: compliance with employment law and awards, leave, anti-discrimination, reviews and professional development, and a code of conduct. Based on AWSS 3.2, 3.3 and 4.4.",
     "object-type": "Organisation",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/14-people-workplace.json",
+    "topics": [
       {
         "id": "TBC",
         "name": "Labour rights / fair work topic (code TBC)",
-        "uri": null
+        "uri": "urn:untp-topic-tbc:labour-rights"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/14-people-workplace.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-15",
     "name": "Wool Clip Preparation",
     "description": "Whether the wool clip is prepared, classed, packed and declared to industry standards and kept free of contamination: shed preparation, dark fibre and contamination mitigation, classing and bale marking, and declarations and digital records. Based on AWSS 5.1 and 5.2.",
     "object-type": "Product",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/15-wool-clip-preparation.json",
+    "topics": [
       {
         "id": "04.02",
         "name": "Quality Performance",
@@ -320,17 +307,16 @@
         "name": "Sanitary and Phytosanitary Measures",
         "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/15-wool-clip-preparation.json"
+    ]
   },
   {
-    "type": "ConformanceAssessment",
     "id": "AU-ASMT-16",
     "name": "Pasture-Fed Diet",
     "description": "Whether animals were raised solely on pasture and forage for their whole lives, without grain supplementation or feedlot confinement. Covers diet only: HGP and antibiotic status are not part of this assessment.",
     "object-type": "Product",
-    "conformity-topics": [
+    "status": "Draft",
+    "uri": "https://github.com/RezareSystems/Meat-Traceablity/blob/main/docs/assessments/16-pasture-fed.json",
+    "topics": [
       {
         "id": "04.02",
         "name": "Quality Performance",
@@ -339,10 +325,8 @@
       {
         "id": "AU-EXT-DIET",
         "name": "Feeding Regime / Pasture-Fed (proposed Australian extension)",
-        "uri": null
+        "uri": "urn:au-ext:feeding-regime"
       }
-    ],
-    "status": "Draft",
-    "uri": "../assessments/16-pasture-fed.json"
+    ]
   }
 ]

@@ -1,78 +1,26 @@
 {
-  "type": "ConformanceAssessment",
   "id": "AU-ASMT-07",
   "name": "Animal Welfare, Handling and Health",
-  "description": "Ensures livestock are handled and cared for in line with the Australian Animal Welfare Standards and Guidelines: training, husbandry procedures and pain relief, health and mortality records, food, water and shelter, and natural behaviours. The training criterion also concerns the people responsible. Based on LPA Element 7 and the AWSS animal welfare requirements.",
-  "object-type": "Facility",
-  "conformity-topics": [
-    {
-      "id": "AU-EXT-WEL",
-      "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
-      "uri": null
-    },
-    {
-      "id": "04.05",
-      "name": "Standards Adherence",
-      "uri": "https://vocabulary.uncefact.org/conformity-topics/standards-adherence"
-    },
-    {
-      "id": "10.05",
-      "name": "Sanitary and Phytosanitary Measures",
-      "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
-    }
-  ],
-  "status": "Draft",
-  "references": "LPA Element 7; AWSS 2.1-2.4",
+  "description": "Ensures livestock are handled and cared for in line with the Australian Animal Welfare Standards and Guidelines: training, husbandry procedures and pain relief, health and mortality records, food, water and shelter, and natural behaviours. The training criterion also concerns the people responsible. Based on LPA Element 7 and the AWSS animal welfare requirements. References: LPA Element 7; AWSS 2.1-2.4.",
   "criteria": [
     {
       "id": "AU-ASMT-07-C1",
       "name": "Welfare standards and training",
       "description": "Current Australian Animal Welfare Standards and Guidelines accessible; person responsible completed LPA Learning or equivalent; staff trained.",
-      "conformity-topics": [
-        {
-          "id": "AU-EXT-WEL",
-          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
-          "uri": null
-        },
-        {
-          "id": "04.05",
-          "name": "Standards Adherence",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/standards-adherence"
-        }
-      ],
-      "reference": "LPA El.7 checklist 1-3; AWSS 2.1.1; was AU-CONF-WEL-02",
+      "reference": "LPA El.7 checklist 1-3; AWSS 2.1.1",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-07-C2",
       "name": "Husbandry procedures and pain relief",
       "description": "Husbandry procedures follow the Standards and Guidelines; appropriate pain relief given for invasive procedures.",
-      "conformity-topics": [
-        {
-          "id": "AU-EXT-WEL",
-          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
-          "uri": null
-        }
-      ],
-      "reference": "AWSS 2.3.10-2.3.17; was AU-CONF-WEL-01 (provisional)",
+      "reference": "AWSS 2.3.10-2.3.17",
       "status": "Provisional"
     },
     {
       "id": "AU-ASMT-07-C3",
       "name": "Disease and death records",
       "description": "Health treatment programs in place; disease and mortality records kept; unexpectedly high mortality investigated.",
-      "conformity-topics": [
-        {
-          "id": "AU-EXT-WEL",
-          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
-          "uri": null
-        },
-        {
-          "id": "10.05",
-          "name": "Sanitary and Phytosanitary Measures",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures"
-        }
-      ],
       "reference": "AWSS 2.2.1-2.2.4",
       "status": "Draft"
     },
@@ -80,13 +28,6 @@
       "id": "AU-ASMT-07-C4",
       "name": "Food, water and shelter",
       "description": "Food and water of adequate quality and quantity; shade and shelter provided.",
-      "conformity-topics": [
-        {
-          "id": "AU-EXT-WEL",
-          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
-          "uri": null
-        }
-      ],
       "reference": "AWSS 2.3.1-2.3.2",
       "status": "Draft"
     },
@@ -94,102 +35,60 @@
       "id": "AU-ASMT-07-C5",
       "name": "Natural behaviours and low-stress handling",
       "description": "Animals free to show normal behaviours; no long-term close confinement; stress minimised in handling; humane destruction.",
-      "conformity-topics": [
-        {
-          "id": "AU-EXT-WEL",
-          "name": "Animal Welfare (proposed Australian extension; no UNECE topic)",
-          "uri": null
-        }
-      ],
       "reference": "LPA El.7 checklist 4; AWSS 2.3.3-2.3.6, 2.4.1-2.4.2",
       "status": "Draft"
     }
   ],
-  "assessed-performance": [
+  "metrics": [
     {
       "id": "AU-ASMT-07-P1",
       "name": "Welfare standards and training conformance",
-      "criterion": "AU-ASMT-07-C1",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-07-C1 is met.",
-      "source": "LPA El.7 checklist 1-3; AWSS 2.1.1; was AU-CONF-WEL-02",
+      "description": "Whether criterion AU-ASMT-07-C1 is met. Allowed values: MET, NOT_MET. Source: LPA El.7 checklist 1-3; AWSS 2.1.1.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-07-P2",
       "name": "Husbandry procedures and pain relief conformance",
-      "criterion": "AU-ASMT-07-C2",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-07-C2 is met.",
-      "source": "AWSS 2.3.10-2.3.17; was AU-CONF-WEL-01 (provisional)",
+      "description": "Whether criterion AU-ASMT-07-C2 is met. Allowed values: MET, NOT_MET. Source: AWSS 2.3.10-2.3.17.",
+      "resultType": "Determination",
       "status": "Provisional"
     },
     {
       "id": "AU-ASMT-07-P3",
       "name": "Disease and death records conformance",
-      "criterion": "AU-ASMT-07-C3",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-07-C3 is met.",
-      "source": "AWSS 2.2.1-2.2.4",
+      "description": "Whether criterion AU-ASMT-07-C3 is met. Allowed values: MET, NOT_MET. Source: AWSS 2.2.1-2.2.4.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-07-P4",
       "name": "Food, water and shelter conformance",
-      "criterion": "AU-ASMT-07-C4",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-07-C4 is met.",
-      "source": "AWSS 2.3.1-2.3.2",
+      "description": "Whether criterion AU-ASMT-07-C4 is met. Allowed values: MET, NOT_MET. Source: AWSS 2.3.1-2.3.2.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-07-P5",
       "name": "Natural behaviours and low-stress handling conformance",
-      "criterion": "AU-ASMT-07-C5",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-07-C5 is met.",
-      "source": "LPA El.7 checklist 4; AWSS 2.3.3-2.3.6, 2.4.1-2.4.2",
+      "description": "Whether criterion AU-ASMT-07-C5 is met. Allowed values: MET, NOT_MET. Source: LPA El.7 checklist 4; AWSS 2.3.3-2.3.6, 2.4.1-2.4.2.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-07-P6",
       "name": "Shade and Shelter score",
-      "criterion": "AU-ASMT-07-C4",
-      "result-type": "Score",
-      "unit": "NPF metric score",
-      "description": "Index of mean distance of production areas to woody vegetation, as a proxy for shade and shelter.",
-      "source": "NPF Shade and Shelter",
-      "status": "Proposed"
+      "description": "Index of mean distance of production areas to woody vegetation, as a proxy for shade and shelter. Unit: NPF metric score. Reports on criterion AU-ASMT-07-C4. Source: NPF Shade and Shelter.",
+      "resultType": "Score",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-07-P7",
       "name": "Annual mortality rate",
-      "criterion": "AU-ASMT-07-C3",
-      "result-type": "Measure",
-      "unit": "% of head",
-      "description": "Deaths as a share of animals on hand over the year, from mortality records.",
-      "source": "Proposed in review",
-      "status": "Proposed"
+      "description": "Deaths as a share of animals on hand over the year, from mortality records. Reports on criterion AU-ASMT-07-C3.",
+      "resultType": "Measure",
+      "unit": "P1",
+      "status": "Draft"
     }
   ]
 }

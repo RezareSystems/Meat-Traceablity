@@ -1,30 +1,12 @@
 {
-  "type": "ConformanceAssessment",
   "id": "AU-ASMT-10",
   "name": "Soil Health",
-  "description": "Management of soil health on the property: stocking rates matched to carrying capacity, soil testing with a management plan, and ground cover maintained. Based on AWSS 1.3 and the NPF Ground Cover metric.",
-  "object-type": "Facility",
-  "conformity-topics": [
-    {
-      "id": "TBC",
-      "name": "Soil health topic (code TBC)",
-      "uri": null
-    }
-  ],
-  "status": "Draft",
-  "references": "AWSS 1.3.1-1.3.4; NPF Ground Cover",
+  "description": "Management of soil health on the property: stocking rates matched to carrying capacity, soil testing with a management plan, and ground cover maintained. Based on AWSS 1.3 and the NPF Ground Cover metric. References: AWSS 1.3.1-1.3.4; NPF Ground Cover.",
   "criteria": [
     {
       "id": "AU-ASMT-10-C1",
       "name": "Stocking rate management",
       "description": "Stocking rates are managed to the carrying capacity of grazing areas.",
-      "conformity-topics": [
-        {
-          "id": "TBC",
-          "name": "Soil health topic (code TBC)",
-          "uri": null
-        }
-      ],
       "reference": "AWSS 1.3.3",
       "status": "Draft"
     },
@@ -32,13 +14,6 @@
       "id": "AU-ASMT-10-C2",
       "name": "Soil testing and management plan",
       "description": "Soil testing identifies remedial actions, and action is taken to manage soil health and fertility.",
-      "conformity-topics": [
-        {
-          "id": "TBC",
-          "name": "Soil health topic (code TBC)",
-          "uri": null
-        }
-      ],
       "reference": "AWSS 1.3.1-1.3.2",
       "status": "Draft"
     },
@@ -46,85 +21,52 @@
       "id": "AU-ASMT-10-C3",
       "name": "Ground cover maintained",
       "description": "Ground cover is maintained to prevent erosion, keep soil carbon and support pasture persistence.",
-      "conformity-topics": [
-        {
-          "id": "TBC",
-          "name": "Soil health topic (code TBC)",
-          "uri": null
-        }
-      ],
       "reference": "AWSS 1.3.4",
       "status": "Draft"
     }
   ],
-  "assessed-performance": [
+  "metrics": [
     {
       "id": "AU-ASMT-10-P1",
       "name": "Stocking rate management conformance",
-      "criterion": "AU-ASMT-10-C1",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-10-C1 is met.",
-      "source": "AWSS 1.3.3",
+      "description": "Whether criterion AU-ASMT-10-C1 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.3.3.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-10-P2",
       "name": "Soil testing and management plan conformance",
-      "criterion": "AU-ASMT-10-C2",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-10-C2 is met.",
-      "source": "AWSS 1.3.1-1.3.2",
+      "description": "Whether criterion AU-ASMT-10-C2 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.3.1-1.3.2.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-10-P3",
       "name": "Ground cover maintained conformance",
-      "criterion": "AU-ASMT-10-C3",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-10-C3 is met.",
-      "source": "AWSS 1.3.4",
+      "description": "Whether criterion AU-ASMT-10-C3 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.3.4.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-10-P4",
       "name": "Ground Cover score",
-      "criterion": "AU-ASMT-10-C3",
-      "result-type": "Score",
-      "unit": "NPF metric score",
-      "description": "Closeness of ground cover to broad ecosystem type benchmarks (NPF hurdle metric).",
-      "source": "NPF Ground Cover",
-      "status": "Proposed"
+      "description": "Closeness of ground cover to broad ecosystem type benchmarks (NPF hurdle metric). Unit: NPF metric score. Reports on criterion AU-ASMT-10-C3. Source: NPF Ground Cover.",
+      "resultType": "Score",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-10-P5",
       "name": "Fractional groundcover",
-      "criterion": "AU-ASMT-10-C3",
-      "result-type": "Measure",
-      "unit": "%",
-      "description": "Share of land with ground cover.",
-      "source": "Was AU-MET-ENV-02 (unlinked)",
+      "description": "Share of land with ground cover. Reports on criterion AU-ASMT-10-C3.",
+      "resultType": "Measure",
+      "unit": "P1",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-10-P6",
       "name": "Soil organic carbon stock",
-      "criterion": "AU-ASMT-10-C2",
-      "result-type": "Measure",
-      "unit": "t C / ha",
-      "description": "Soil organic carbon stock and change.",
-      "source": "Was AU-MET-ENV-03 (unlinked)",
+      "description": "Soil organic carbon stock and change. Unit: t C / ha. Reports on criterion AU-ASMT-10-C2.",
+      "resultType": "Measure",
       "status": "Draft"
     }
   ]

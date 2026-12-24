@@ -1,54 +1,20 @@
 {
-  "type": "ConformanceAssessment",
   "id": "AU-ASMT-09",
   "name": "Deforestation-Free Production",
-  "description": "Whether the property's land parcels have been deforested after 31 December 2020, and how forest cover has changed since. Supports EU Deforestation Regulation requirements; also AWSS 1.4.5.",
-  "object-type": "Facility",
-  "conformity-topics": [
-    {
-      "id": "01.05",
-      "name": "Ecosystem Preservation",
-      "uri": "https://vocabulary.uncefact.org/conformity-topics/ecosystem-preservation"
-    },
-    {
-      "id": "01.06",
-      "name": "Forest Conservation",
-      "uri": "https://vocabulary.uncefact.org/conformity-topics/forest-conservation"
-    }
-  ],
-  "status": "Draft",
-  "references": "EUDR; AWSS 1.4.5",
+  "description": "Whether the property's land parcels have been deforested after 31 December 2020, and how forest cover has changed since. Supports EU Deforestation Regulation requirements; also AWSS 1.4.5. References: EUDR; AWSS 1.4.5.",
   "criteria": [
     {
       "id": "AU-ASMT-09-C1",
       "name": "No deforestation after cut-off date",
       "description": "No conversion of forest on the PIC's land parcels after 31 December 2020, verified against a certified satellite baseline.",
-      "conformity-topics": [
-        {
-          "id": "01.05",
-          "name": "Ecosystem Preservation",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/ecosystem-preservation"
-        },
-        {
-          "id": "01.06",
-          "name": "Forest Conservation",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/forest-conservation"
-        }
-      ],
-      "reference": "EUDR; was AU-CONF-ENV-01",
+      "reference": "EUDR",
+      "thresholdValues": "Cut-off date: 2020-12-31",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-09-C2",
       "name": "Clearing only with legal consent",
       "description": "Any clearing proceeds only under local, state and national regulations with the required consent.",
-      "conformity-topics": [
-        {
-          "id": "01.05",
-          "name": "Ecosystem Preservation",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/ecosystem-preservation"
-        }
-      ],
       "reference": "AWSS 1.4.5",
       "status": "Draft"
     },
@@ -56,111 +22,71 @@
       "id": "AU-ASMT-09-C3",
       "name": "Definition of deforestation and assessment period",
       "description": "The definition of deforestation used and the minimum satellite history assessed (proposed 10 years).",
-      "conformity-topics": [
-        {
-          "id": "01.05",
-          "name": "Ecosystem Preservation",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/ecosystem-preservation"
-        },
-        {
-          "id": "01.06",
-          "name": "Forest Conservation",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/forest-conservation"
-        }
-      ],
       "reference": "AATP example credential",
-      "status": "Proposed"
+      "thresholdValues": "Minimum assessment period: 10 years (proposed)",
+      "status": "Draft"
     }
   ],
-  "assessed-performance": [
+  "metrics": [
     {
       "id": "AU-ASMT-09-P1",
       "name": "No deforestation after cut-off date conformance",
-      "criterion": "AU-ASMT-09-C1",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-09-C1 is met.",
-      "source": "EUDR; was AU-CONF-ENV-01",
+      "description": "Whether criterion AU-ASMT-09-C1 is met. Allowed values: MET, NOT_MET. Source: EUDR.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-09-P2",
       "name": "Clearing only with legal consent conformance",
-      "criterion": "AU-ASMT-09-C2",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-09-C2 is met.",
-      "source": "AWSS 1.4.5",
+      "description": "Whether criterion AU-ASMT-09-C2 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.4.5.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-09-P3",
       "name": "Definition of deforestation and assessment period conformance",
-      "criterion": "AU-ASMT-09-C3",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-09-C3 is met.",
-      "source": "AATP example credential",
-      "status": "Proposed"
+      "description": "Whether criterion AU-ASMT-09-C3 is met. Allowed values: MET, NOT_MET. Source: AATP example credential.",
+      "resultType": "Determination",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-09-P4",
       "name": "Forested land cover",
-      "criterion": "AU-ASMT-09-C1",
-      "result-type": "Measure",
-      "unit": "ha and % of property, by year",
-      "description": "Area of the property under forest cover each year.",
-      "source": "Proposed in review",
-      "status": "Proposed"
+      "description": "Area of the property under forest cover each year. Unit: ha and % of property, by year. Reports on criterion AU-ASMT-09-C1.",
+      "resultType": "Measure",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-09-P5",
       "name": "Deforested area since cut-off",
-      "criterion": "AU-ASMT-09-C1",
-      "result-type": "Measure",
-      "unit": "ha, by year since 2020",
-      "description": "Area converted from forest since 31 Dec 2020.",
-      "source": "Proposed in review",
-      "status": "Proposed"
+      "description": "Area converted from forest since 31 Dec 2020. Reported by year since 2020. Reports on criterion AU-ASMT-09-C1.",
+      "resultType": "Measure",
+      "unit": "HAR",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-09-P6",
       "name": "Afforested area since cut-off",
-      "criterion": "AU-ASMT-09-C1",
-      "result-type": "Measure",
-      "unit": "ha, by year since 2020",
-      "description": "Area newly forested since 31 Dec 2020.",
-      "source": "Proposed in review",
-      "status": "Proposed"
+      "description": "Area newly forested since 31 Dec 2020. Reported by year since 2020. Reports on criterion AU-ASMT-09-C1.",
+      "resultType": "Measure",
+      "unit": "HAR",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-09-P7",
       "name": "Total property area assessed",
-      "criterion": "AU-ASMT-09-C3",
-      "result-type": "Measure",
-      "unit": "ha",
-      "description": "Area of land parcels covered by the assessment.",
-      "source": "AATP example credential",
-      "status": "Proposed"
+      "description": "Area of land parcels covered by the assessment. Reports on criterion AU-ASMT-09-C3. Source: AATP example credential.",
+      "resultType": "Measure",
+      "unit": "HAR",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-09-P8",
       "name": "Satellite imagery temporal coverage",
-      "criterion": "AU-ASMT-09-C3",
-      "result-type": "Measure",
-      "unit": "% of assessment period",
-      "description": "Share of the assessment period with usable imagery.",
-      "source": "AATP example credential",
-      "status": "Proposed"
+      "description": "Share of the assessment period with usable imagery. Reports on criterion AU-ASMT-09-C3. Source: AATP example credential.",
+      "resultType": "Measure",
+      "unit": "P1",
+      "status": "Draft"
     }
   ]
 }

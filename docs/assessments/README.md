@@ -1,17 +1,17 @@
 # Conformance Assessments
 
-> Draft for technical working group review. These pages are generated from the JSON files beside them (`docs/assessments/*.json`, listed in [`docs/index/assessments.json`](../index/assessments.json)). To suggest a change, comment on the pull request or open an issue quoting the ID (e.g. `AU-ASMT-01-C2`).
+> Draft for technical working group review. These pages are generated from the JSON files beside them (`docs/assessments/*.json`, listed in [`docs/index/assessments.json`](../index/assessments.json)), which follow the schemas in `src/schemas/`. To suggest a change, comment on the pull request or open an issue quoting the ID (e.g. `AU-ASMT-01-C2`).
 
-Each **assessment** follows the UNTP conformity assessment model. It states the **object** being assessed (a facility, product or organisation) and has:
+Each **assessment** states the type of **object** assessed (a facility, product or organisation) and has:
 
-- **Criteria**: what is assessed, each linked to the UNTP conformity topics it covers.
-- **Assessed performance**: the results reported, either a **determination** (Met / Not met) for a criterion, or a **measure** or **score** (a value with a unit).
+- **Criteria**: what is assessed, with the source requirement and any threshold values.
+- **Performance metrics**: the results reported, as a **determination** (e.g. Met / Not met), a **measure** (a value with a unit) or a **score**.
 
 Assessments 01 to 07 follow the seven elements of Livestock Production Assurance (LPA). The others draw on the Australian Wool Sustainability Scheme (AWSS) grower standard and the Nature Positive Farming (NPF) metrics.
 
 ## Assessments
 
-| # | Assessment | Object | Criteria | Assessed performance | Conformity topics | Status | Data |
+| # | Assessment | Object type | Criteria | Metrics | Topics | Status | Data |
 |---|---|---|---|---|---|---|---|
 | 01 | [Contaminant Risk Management](01-contaminant-risk.md) | Facility | 4 | 4 | [10.05 Sanitary and Phytosanitary Measures](https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures)<br>[05.08 Supply Chain Risk Reduction](https://vocabulary.uncefact.org/conformity-topics/supply-chain-risk-reduction) | Draft | [JSON](01-contaminant-risk.json) |
 | 02 | [Safe and Responsible Animal Treatments](02-animal-treatments.md) | Facility | 5 | 6 | [04.05 Standards Adherence](https://vocabulary.uncefact.org/conformity-topics/standards-adherence)<br>[04.03 Substance Control](https://vocabulary.uncefact.org/conformity-topics/substance-control)<br>[10.05 Sanitary and Phytosanitary Measures](https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures) | Draft | [JSON](02-animal-treatments.json) |
@@ -32,6 +32,6 @@ Assessments 01 to 07 follow the seven elements of Livestock Production Assurance
 
 ## Notes
 
-- **Status:** *Draft* items come from a source standard or the earlier draft vocabulary. *Proposed* items are suggestions for the working group to confirm. *Provisional* items are kept pending a check.
-- **Conformity topics** link to the UNTP Conformity Topics vocabulary. Topics marked *code TBC* still need their UNTP code confirmed; topics marked *proposed Australian extension* have no UNECE equivalent.
-- **Wool intensities** (water, fertiliser, net emissions) are reported per kg of greasy or clean wool.
+- **Status:** *Draft* items are not yet reviewed; *Provisional* items are kept pending a check.
+- **Topics** link to the UNTP Conformity Topics vocabulary. Topics marked *code TBC* still need their UNTP code confirmed; topics marked *proposed Australian extension* have no UNECE equivalent.
+- **Units** use UN/ECE Recommendation 20 codes (e.g. `HAR` hectare, `P1` percent, `DAY`, `HUR` hour). Where no code applies yet, the unit is given in the metric description. Wool intensities are per kg of greasy or clean wool.

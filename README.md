@@ -4,13 +4,13 @@ Draft controlled vocabulary for red meat traceability (MLA project V.ISC.2629), 
 
 ## Current focus: conformance assessments
 
-Each assessment follows the UNTP conformity assessment model: the object assessed, the criteria (linked to UNTP conformity topics) and the assessed performance (determinations, measures and scores).
+Each assessment follows the UNTP conformity assessment model: the type of object assessed, the conformity topics it covers, its criteria and its performance metrics (determinations, measures and scores).
 
 - **Start here:** [Conformance Assessments](docs/assessments/README.md)
 - **Assessment list (JSON):** [`docs/index/assessments.json`](docs/index/assessments.json)
 - **One JSON and one markdown file per assessment:** [`docs/assessments/`](docs/assessments/)
 
-The JSON files are the source; the markdown pages are generated from them.
+The JSON files are the source; the markdown pages are generated from them. The JSON follows the draft schemas in `src/schemas/` (`ConformanceAssessments.json` for the list and `ConformanceAssessmentDetails.json` for each assessment).
 
 ## Status
 

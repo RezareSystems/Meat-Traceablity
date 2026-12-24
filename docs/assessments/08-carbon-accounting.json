@@ -1,146 +1,80 @@
 {
-  "type": "ConformanceAssessment",
   "id": "AU-ASMT-08",
   "name": "Carbon Accounting - Emissions and Removals",
-  "description": "Whether the producer accounts for the farm's greenhouse gas emissions and removals with a recognised calculator, and the resulting emissions intensity. Based on AWSS 1.6 and the NPF Net GHG Emissions Intensity metric.",
-  "object-type": "Facility",
-  "conformity-topics": [
-    {
-      "id": "01.01",
-      "name": "Greenhouse Gas Emissions",
-      "uri": "https://vocabulary.uncefact.org/conformity-topics/greenhouse-gas-emissions"
-    }
-  ],
-  "status": "Draft",
-  "references": "AWSS 1.6.1-1.6.2; NPF Net GHG Emissions Intensity",
+  "description": "Whether the producer accounts for the farm's greenhouse gas emissions and removals with a recognised calculator, and the resulting emissions intensity. Based on AWSS 1.6 and the NPF Net GHG Emissions Intensity metric. References: AWSS 1.6.1-1.6.2; NPF Net GHG Emissions Intensity.",
   "criteria": [
     {
       "id": "AU-ASMT-08-C1",
       "name": "Current farm GHG account",
       "description": "Net emissions estimated with a recognised carbon calculator within the last 12 months.",
-      "conformity-topics": [
-        {
-          "id": "01.01",
-          "name": "Greenhouse Gas Emissions",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/greenhouse-gas-emissions"
-        }
-      ],
-      "reference": "AWSS 1.6.1; was AU-CONF-ENV-02",
+      "reference": "AWSS 1.6.1",
+      "thresholdValues": "Account completed within the last 12 months",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-08-C2",
       "name": "Removals accounted for",
       "description": "On-farm sequestration (removals) is estimated alongside emissions to give net emissions.",
-      "conformity-topics": [
-        {
-          "id": "01.01",
-          "name": "Greenhouse Gas Emissions",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/greenhouse-gas-emissions"
-        }
-      ],
       "reference": "NPF Net GHG Emissions Intensity",
-      "status": "Proposed"
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-08-C3",
       "name": "Reduction opportunities assessed",
       "description": "Opportunities to reduce emissions intensity are assessed for implementation.",
-      "conformity-topics": [
-        {
-          "id": "01.01",
-          "name": "Greenhouse Gas Emissions",
-          "uri": "https://vocabulary.uncefact.org/conformity-topics/greenhouse-gas-emissions"
-        }
-      ],
       "reference": "AWSS 1.6.2",
       "status": "Draft"
     }
   ],
-  "assessed-performance": [
+  "metrics": [
     {
       "id": "AU-ASMT-08-P1",
       "name": "Current farm GHG account conformance",
-      "criterion": "AU-ASMT-08-C1",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-08-C1 is met.",
-      "source": "AWSS 1.6.1; was AU-CONF-ENV-02",
+      "description": "Whether criterion AU-ASMT-08-C1 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.6.1.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-08-P2",
       "name": "Removals accounted for conformance",
-      "criterion": "AU-ASMT-08-C2",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-08-C2 is met.",
-      "source": "NPF Net GHG Emissions Intensity",
-      "status": "Proposed"
+      "description": "Whether criterion AU-ASMT-08-C2 is met. Allowed values: MET, NOT_MET. Source: NPF Net GHG Emissions Intensity.",
+      "resultType": "Determination",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-08-P3",
       "name": "Reduction opportunities assessed conformance",
-      "criterion": "AU-ASMT-08-C3",
-      "result-type": "Determination",
-      "allowed-values": [
-        "MET",
-        "NOT_MET"
-      ],
-      "description": "Whether criterion AU-ASMT-08-C3 is met.",
-      "source": "AWSS 1.6.2",
+      "description": "Whether criterion AU-ASMT-08-C3 is met. Allowed values: MET, NOT_MET. Source: AWSS 1.6.2.",
+      "resultType": "Determination",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-08-P4",
       "name": "Net GHG emissions intensity",
-      "criterion": "AU-ASMT-08-C1",
-      "result-type": "Measure",
-      "unit": "kg CO2e / kg wool (greasy or clean)",
-      "description": "Scope 1, 2 and 3 emissions minus on-farm removals, per kg of wool (greasy or clean).",
-      "source": "NPF Net GHG Emissions Intensity (hurdle metric)",
-      "status": "Proposed"
+      "description": "Scope 1, 2 and 3 emissions minus on-farm removals, per kg of wool (greasy or clean). Unit: kg CO2e / kg wool (greasy or clean). Reports on criterion AU-ASMT-08-C1. Source: NPF Net GHG Emissions Intensity (hurdle metric).",
+      "resultType": "Measure",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-08-P5",
       "name": "Farm-gate liveweight GHG emissions intensity",
-      "criterion": "AU-ASMT-08-C1",
-      "result-type": "Measure",
-      "unit": "kg CO2e / kg LWG",
-      "description": "Scope 1 and 2 emissions divided by liveweight gain produced. UNTP performance metric 01.06.",
-      "source": "Was AU-MET-ENV-01",
+      "description": "Scope 1 and 2 emissions divided by liveweight gain produced. UNTP performance metric 01.06. Unit: kg CO2e / kg LWG. Reports on criterion AU-ASMT-08-C1.",
+      "resultType": "Measure",
       "status": "Draft"
     },
     {
       "id": "AU-ASMT-08-P6",
       "name": "Annual removals",
-      "criterion": "AU-ASMT-08-C2",
-      "result-type": "Measure",
-      "unit": "t CO2e / year",
-      "description": "On-farm sequestration estimated for the year.",
-      "source": "NPF Net GHG Emissions Intensity",
-      "status": "Proposed"
+      "description": "On-farm sequestration estimated for the year. Unit: t CO2e / year. Reports on criterion AU-ASMT-08-C2. Source: NPF Net GHG Emissions Intensity.",
+      "resultType": "Measure",
+      "status": "Draft"
     },
     {
       "id": "AU-ASMT-08-P7",
       "name": "Carbon calculator used",
-      "criterion": "AU-ASMT-08-C1",
-      "result-type": "Determination",
-      "allowed-values": [
-        "SB-P",
-        "SheepBal",
-        "G-RES",
-        "Other"
-      ],
-      "description": "The calculator used for the account.",
-      "source": "Proposed in review",
-      "status": "Proposed"
+      "description": "The calculator used for the account. Allowed values: SB-P, SheepBal, G-RES, Other.",
+      "resultType": "Determination",
+      "status": "Draft"
     }
   ]
 }

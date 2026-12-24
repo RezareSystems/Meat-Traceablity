@@ -1,15 +1,13 @@
 # AU-ASMT-06 · Biosecurity Controls
 
-> Draft for technical working group review. These pages are generated from the JSON files beside them (`docs/assessments/*.json`, listed in [`docs/index/assessments.json`](../index/assessments.json)). To suggest a change, comment on the pull request or open an issue quoting the ID (e.g. `AU-ASMT-01-C2`).
+> Draft for technical working group review. These pages are generated from the JSON files beside them (`docs/assessments/*.json`, listed in [`docs/index/assessments.json`](../index/assessments.json)), which follow the schemas in `src/schemas/`. To suggest a change, comment on the pull request or open an issue quoting the ID (e.g. `AU-ASMT-01-C2`).
 
-Minimises the risk of disease entering, spreading on or leaving the property: a farm biosecurity plan, the health status of incoming stock, monitoring and reporting, control of people and vehicles, and compliance with movement restrictions. Based on LPA Element 6.
+Minimises the risk of disease entering, spreading on or leaving the property: a farm biosecurity plan, the health status of incoming stock, monitoring and reporting, control of people and vehicles, and compliance with movement restrictions. Based on LPA Element 6. References: LPA Element 6; AWSS 4.3.1-4.3.4.
 
 | Field | Value |
 |---|---|
-| **Type** | ConformanceAssessment |
 | **Object type** | Facility |
-| **Conformity topics** | [10.05 Sanitary and Phytosanitary Measures](https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures)<br>[05.06 Origin Tracking](https://vocabulary.uncefact.org/conformity-topics/origin-tracking) |
-| **References** | LPA Element 6; AWSS 4.3.1-4.3.4 |
+| **Topics** | [10.05 Sanitary and Phytosanitary Measures](https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures)<br>[05.06 Origin Tracking](https://vocabulary.uncefact.org/conformity-topics/origin-tracking) |
 | **Status** | Draft |
 | **Data** | [06-biosecurity.json](06-biosecurity.json) |
 
@@ -21,7 +19,6 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Description** | A documented Farm Biosecurity Plan for the PIC covering livestock introductions, people, vehicles and equipment, and disease prevention. |
-| **Conformity topics** | [10.05 Sanitary and Phytosanitary Measures](https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures) |
 | **Reference** | LPA El.6 checklist 1; AWSS 4.3.2 |
 | **Status** | Draft |
 
@@ -31,8 +28,7 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Description** | Incoming livestock have a known health status (e.g. health declaration) and are inspected and isolated on arrival. |
-| **Conformity topics** | [10.05 Sanitary and Phytosanitary Measures](https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures)<br>[05.06 Origin Tracking](https://vocabulary.uncefact.org/conformity-topics/origin-tracking) |
-| **Reference** | LPA El.6 checklist 2-3; was AU-CONF-BIO-01 |
+| **Reference** | LPA El.6 checklist 2-3 |
 | **Status** | Draft |
 
 <a id="au-asmt-06-c3"></a>
@@ -41,7 +37,6 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Description** | Livestock inspected regularly; straying minimised; unusual disease or deaths reported to a vet or animal health officer. |
-| **Conformity topics** | [10.05 Sanitary and Phytosanitary Measures](https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures) |
 | **Reference** | LPA El.6 checklist 4-6; AWSS 4.3.3-4.3.4 |
 | **Status** | Draft |
 
@@ -51,7 +46,6 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Description** | People, vehicles and equipment entering the property are controlled and recorded where practical. |
-| **Conformity topics** | [10.05 Sanitary and Phytosanitary Measures](https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures) |
 | **Reference** | LPA El.6 checklist 7 |
 | **Status** | Draft |
 
@@ -61,11 +55,10 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Description** | Biosecurity legislation complied with; no movements in breach of quarantine, disease or tick zone restrictions. |
-| **Conformity topics** | [10.05 Sanitary and Phytosanitary Measures](https://vocabulary.uncefact.org/conformity-topics/sanitary-and-phytosanitary-measures)<br>[05.06 Origin Tracking](https://vocabulary.uncefact.org/conformity-topics/origin-tracking) |
-| **Reference** | AWSS 4.3.1; was AU-CONF-BIO-02 |
+| **Reference** | AWSS 4.3.1 |
 | **Status** | Draft |
 
-## Assessed performance
+## Performance metrics
 
 <a id="au-asmt-06-p1"></a>
 ### AU-ASMT-06-P1 · Farm biosecurity plan conformance
@@ -73,10 +66,7 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Result type** | Determination |
-| **Allowed values** | `MET, NOT_MET` |
-| **Criterion** | [AU-ASMT-06-C1](#au-asmt-06-c1) |
-| **Description** | Whether criterion AU-ASMT-06-C1 is met. |
-| **Source** | LPA El.6 checklist 1; AWSS 4.3.2 |
+| **Description** | Whether criterion AU-ASMT-06-C1 is met. Allowed values: MET, NOT_MET. Source: LPA El.6 checklist 1; AWSS 4.3.2. |
 | **Status** | Draft |
 
 <a id="au-asmt-06-p2"></a>
@@ -85,10 +75,7 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Result type** | Determination |
-| **Allowed values** | `MET, NOT_MET` |
-| **Criterion** | [AU-ASMT-06-C2](#au-asmt-06-c2) |
-| **Description** | Whether criterion AU-ASMT-06-C2 is met. |
-| **Source** | LPA El.6 checklist 2-3; was AU-CONF-BIO-01 |
+| **Description** | Whether criterion AU-ASMT-06-C2 is met. Allowed values: MET, NOT_MET. Source: LPA El.6 checklist 2-3. |
 | **Status** | Draft |
 
 <a id="au-asmt-06-p3"></a>
@@ -97,10 +84,7 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Result type** | Determination |
-| **Allowed values** | `MET, NOT_MET` |
-| **Criterion** | [AU-ASMT-06-C3](#au-asmt-06-c3) |
-| **Description** | Whether criterion AU-ASMT-06-C3 is met. |
-| **Source** | LPA El.6 checklist 4-6; AWSS 4.3.3-4.3.4 |
+| **Description** | Whether criterion AU-ASMT-06-C3 is met. Allowed values: MET, NOT_MET. Source: LPA El.6 checklist 4-6; AWSS 4.3.3-4.3.4. |
 | **Status** | Draft |
 
 <a id="au-asmt-06-p4"></a>
@@ -109,10 +93,7 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Result type** | Determination |
-| **Allowed values** | `MET, NOT_MET` |
-| **Criterion** | [AU-ASMT-06-C4](#au-asmt-06-c4) |
-| **Description** | Whether criterion AU-ASMT-06-C4 is met. |
-| **Source** | LPA El.6 checklist 7 |
+| **Description** | Whether criterion AU-ASMT-06-C4 is met. Allowed values: MET, NOT_MET. Source: LPA El.6 checklist 7. |
 | **Status** | Draft |
 
 <a id="au-asmt-06-p5"></a>
@@ -121,10 +102,7 @@ Minimises the risk of disease entering, spreading on or leaving the property: a 
 | Field | Value |
 |---|---|
 | **Result type** | Determination |
-| **Allowed values** | `MET, NOT_MET` |
-| **Criterion** | [AU-ASMT-06-C5](#au-asmt-06-c5) |
-| **Description** | Whether criterion AU-ASMT-06-C5 is met. |
-| **Source** | AWSS 4.3.1; was AU-CONF-BIO-02 |
+| **Description** | Whether criterion AU-ASMT-06-C5 is met. Allowed values: MET, NOT_MET. Source: AWSS 4.3.1. |
 | **Status** | Draft |
 
 [← All assessments](README.md)
